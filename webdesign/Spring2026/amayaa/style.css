@@ -1,0 +1,95 @@
+/*
+selector {
+  property: value; 
+  }
+*/
+@import url('https://fonts.googleapis.com/css2?family=Rye&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap');
+
+h1{
+    color:#9E113F;
+        font-family: "Rye", serif;
+    font-size: 400%;
+    text-align: center;
+    border: 6px solid white;
+}
+ul{
+    background-color:#9E113F;
+    list-style-type:none;
+    display:flex;
+     font-family: "Playfair Display", serif;
+}
+
+
+li a{
+    display:block;
+    color:white;
+    padding: 14px 20px;
+    font-size:250%;
+}
+li a:hover{
+    color:#E38E7D;
+}
+img{
+    width:40%;
+    length:70px;
+    float: right;
+}
+
+h2{
+    font-size: 150%;
+}
+p{
+    font-size: 150%;
+}
+.zayan{
+    display:flex;
+    align-items: flex-start;
+    gap: 15px;
+    font-family: "Merriweather", serif;;
+}
+.image-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.Amaya{
+      display:flex;
+    align-items: flex-start;
+    gap: 15px;
+    font-family: "Merriweather", serif;;
+}
+.image-box img{
+    width:400px;
+    height: auto;
+}
+#ques{
+    color:black;
+    font-family: "Merriweather", serif;;
+}
+#Mom{
+    color:#105A85;
+    text-align: center;
+    font-size: 200%
+}
+body{
+    background-image: url(https://codehs.com/uploads/25aae2885569956e4277d210ab57e3f3);
+     background-repeat: no-repeat;
+     background-size: cover;
+  background-position: center;
+  
+}
+p{
+font-family: "Merriweather", serif;;
+}
+h2{
+    font-family: "Merriweather", serif;;
+}
+
+
+.you{
+    font-family: "Merriweather", serif;;
+}
