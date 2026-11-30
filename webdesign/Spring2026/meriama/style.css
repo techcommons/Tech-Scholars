@@ -1,0 +1,1436 @@
+/* =========================================
+   RESET AND GLOBAL STYLES
+========================================= */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #eee7df;
+  color: #403a35;
+  font-family: "Oswald", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  transition: 0.25s ease;
+}
+
+main {
+  padding: 55px 24px 80px;
+}
+
+section {
+  scroll-margin-top: 100px;
+}
+
+
+/* =========================================
+   HEADER AND HERO AREA
+========================================= */
+
+.top-section {
+  background:
+    linear-gradient(rgba(92, 8, 20, 0.72), rgba(62, 5, 14, 0.84)),
+    url("https://static.vecteezy.com/system/resources/previews/055/791/054/non_2x/arabic-ethnic-pattern-sweaterfolk-embroidery-aztec-geometric-ornament-print-design-for-carpet-wallpaper-clothing-wrapping-fabric-vector.jpg")
+    center / cover no-repeat;
+
+  color: white;
+  min-height: 500px;
+  padding: 70px 24px 0;
+  text-align: center;
+}
+
+.title-area {
+  margin: 0 auto;
+  max-width: 1050px;
+}
+
+.small-heading,
+.section-label {
+  color: #a67f5d;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.top-section .small-heading {
+  color: #ead7c3;
+  margin-bottom: 14px;
+}
+
+h1 {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(54px, 8vw, 100px);
+  font-weight: 400;
+  letter-spacing: 1px;
+  line-height: 0.95;
+  margin: 0 auto 25px;
+  max-width: 1100px;
+}
+
+.subtitle {
+  font-family: Georgia, serif;
+  font-size: clamp(19px, 2.2vw, 25px);
+  font-style: italic;
+  margin-bottom: 8px;
+}
+
+.author {
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 2px;
+  margin-bottom: 45px;
+  text-transform: uppercase;
+}
+
+
+/* =========================================
+   NAVIGATION BAR
+========================================= */
+
+.navbar {
+  background-color: rgba(42, 33, 27, 0.93);
+  margin: 0 -24px;
+  padding: 0 24px;
+}
+
+.navbar ul {
+  align-items: stretch;
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+.navbar li {
+  display: flex;
+}
+
+.navbar a {
+  align-items: center;
+  border-bottom: 4px solid transparent;
+  color: #f8f3ed;
+  display: flex;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.6px;
+  padding: 20px 18px 16px;
+  text-decoration: none;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  background-color: rgba(255, 255, 255, 0.08);
+  border-bottom-color: #c8a47e;
+  color: #ffffff;
+}
+
+
+/* =========================================
+   GENERAL HEADINGS AND TEXT
+========================================= */
+
+h2 {
+  color: #4f4338;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: clamp(40px, 5vw, 60px);
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  line-height: 1.05;
+}
+
+h3 {
+  color: #51453c;
+  font-size: 27px;
+  line-height: 1.2;
+}
+
+p {
+  margin-bottom: 18px;
+}
+
+em {
+  font-family: Georgia, serif;
+}
+
+
+/* =========================================
+   INTRODUCTION CARDS
+========================================= */
+
+.intro-card {
+  background-color: white;
+  border: 1px solid #ded7cf;
+  border-radius: 22px;
+  box-shadow: 0 10px 30px rgba(55, 44, 36, 0.08);
+  margin: 0 auto 45px;
+  max-width: 1150px;
+  padding: 48px;
+}
+
+.intro-card .section-label {
+  margin-bottom: 8px;
+}
+
+.intro-card h2 {
+  margin-bottom: 22px;
+}
+
+.intro-card p {
+  max-width: 950px;
+}
+
+
+/* =========================================
+   SECTION HEADINGS
+========================================= */
+
+.section-heading {
+  margin-bottom: 28px;
+  text-align: center;
+}
+
+.section-heading .section-label {
+  margin-bottom: 8px;
+}
+
+.topic-section {
+  margin: 65px auto;
+  max-width: 1150px;
+}
+
+
+/* =========================================
+   TOPIC CARDS
+========================================= */
+
+.topic-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.topic-card {
+  background-color: white;
+  border: 1px solid #ded7cf;
+  border-radius: 20px;
+  box-shadow: 0 9px 24px rgba(55, 44, 36, 0.07);
+  padding: 34px;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.topic-card:hover {
+  box-shadow: 0 16px 35px rgba(55, 44, 36, 0.13);
+  transform: translateY(-7px);
+}
+
+.topic-card h3 {
+  margin-bottom: 14px;
+}
+
+.topic-card p:last-child {
+  margin-bottom: 0;
+}
+
+.card-number {
+  color: #b6916d;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 42px;
+  line-height: 1;
+  margin-bottom: 14px;
+}
+
+
+/* =========================================
+   TWO-COLUMN CONTENT SECTIONS
+========================================= */
+
+.content-two-column {
+  display: grid;
+  gap: 26px;
+  grid-template-columns: 1.4fr 1fr;
+  margin: 0 auto 45px;
+  max-width: 1150px;
+}
+
+.text-card,
+.highlight-card {
+  border: 1px solid #ded7cf;
+  border-radius: 20px;
+  box-shadow: 0 9px 25px rgba(55, 44, 36, 0.08);
+  padding: 40px;
+}
+
+.text-card {
+  background-color: white;
+}
+
+.highlight-card {
+  background-color: #ddcfbe;
+}
+
+.text-card h2,
+.highlight-card h2 {
+  margin-bottom: 20px;
+}
+
+.highlight-card blockquote {
+  color: #4e4137;
+  font-family: Georgia, serif;
+  font-size: clamp(22px, 2.5vw, 28px);
+  font-style: italic;
+  line-height: 1.5;
+  margin-bottom: 22px;
+}
+/* =========================================
+   DIABETES DATA GRAPH
+========================================= */
+
+.diabetes-data-section {
+  background-color: #fffafa;
+  border: 1px solid #e8c8ce;
+  border-radius: 24px;
+  box-shadow: 0 12px 32px rgba(83, 18, 31, 0.1);
+  margin: 50px auto;
+  max-width: 1150px;
+  padding: 48px;
+}
+
+.data-heading {
+  margin-bottom: 40px;
+  max-width: 850px;
+}
+
+.data-heading .section-label {
+  margin-bottom: 8px;
+}
+
+.data-heading h2 {
+  color: #76182a;
+  margin-bottom: 18px;
+}
+
+.data-heading p:last-child {
+  color: #533b40;
+  margin-bottom: 0;
+}
+
+
+/* Chart and callout layout */
+
+.data-visual {
+  align-items: stretch;
+  display: grid;
+  gap: 35px;
+  grid-template-columns: 1.7fr 0.9fr;
+}
+
+
+/* Horizontal bar chart */
+
+.bar-chart {
+  background-color: #f9ecee;
+  border: 1px solid #ebcbd1;
+  border-radius: 20px;
+  padding: 34px;
+}
+
+.bar-row {
+  align-items: center;
+  display: grid;
+  gap: 18px;
+  grid-template-columns: 175px 1fr;
+  margin-bottom: 24px;
+}
+
+.bar-label {
+  color: #542f37;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.bar-track {
+  background-color: #ead5d9;
+  border-radius: 50px;
+  height: 34px;
+  overflow: hidden;
+  position: relative;
+}
+
+.bar-fill {
+  align-items: center;
+  animation: growBar 1.2s ease forwards;
+  background:
+    linear-gradient(
+      90deg,
+      #8f1d32,
+      #bd4055
+    );
+  border-radius: 50px;
+  display: flex;
+  height: 100%;
+  justify-content: flex-end;
+  min-width: 58px;
+  padding-right: 11px;
+  width: var(--bar-width);
+}
+
+.bar-fill span {
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.overall-row {
+  border-bottom: 1px solid #dfbfc5;
+  margin-bottom: 28px;
+  padding-bottom: 28px;
+}
+
+.overall-row .bar-fill {
+  background:
+    linear-gradient(
+      90deg,
+      #5f1221,
+      #8f1d32
+    );
+}
+
+.chart-note {
+  color: #795d62;
+  font-family: Georgia, serif;
+  font-size: 13px;
+  font-style: italic;
+  margin: 8px 0 0;
+  text-align: right;
+}
+
+
+/* Animation */
+
+@keyframes growBar {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: var(--bar-width);
+  }
+}
+
+
+/* Missing-data callout */
+
+.data-callout {
+  background-color: #7b182b;
+  border-radius: 20px;
+  color: white;
+  padding: 34px;
+  position: relative;
+}
+
+.data-callout::before {
+  border-bottom: 18px solid transparent;
+  border-right: 22px solid #7b182b;
+  border-top: 18px solid transparent;
+  content: "";
+  left: -21px;
+  position: absolute;
+  top: 80px;
+}
+
+.callout-icon {
+  align-items: center;
+  background-color: #f5c6ce;
+  border-radius: 50%;
+  color: #76182a;
+  display: flex;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 32px;
+  height: 52px;
+  justify-content: center;
+  margin-bottom: 20px;
+  width: 52px;
+}
+
+.callout-label {
+  color: #f1bcc5;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.data-callout h3 {
+  color: white;
+  font-size: 31px;
+  margin-bottom: 18px;
+}
+
+.data-callout p {
+  color: #fff1f3;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+
+/* Main takeaway */
+
+.inequality-message {
+  align-items: center;
+  background-color: #f0cfd5;
+  border-left: 7px solid #8f1d32;
+  border-radius: 16px;
+  display: flex;
+  gap: 22px;
+  margin-top: 32px;
+  padding: 24px 28px;
+}
+
+.message-number {
+  color: #7b182b;
+  flex-shrink: 0;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 55px;
+  line-height: 1;
+}
+
+.inequality-message p {
+  color: #4b2930;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.data-source {
+  color: #81676c;
+  font-family: Georgia, serif;
+  font-size: 13px;
+  font-style: italic;
+  margin: 20px 0 0;
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 850px) {
+  .data-visual {
+    grid-template-columns: 1fr;
+  }
+
+  .data-callout::before {
+    border-bottom: 22px solid #7b182b;
+    border-left: 18px solid transparent;
+    border-right: 18px solid transparent;
+    border-top: 0;
+    left: 45px;
+    top: -20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .diabetes-data-section {
+    padding: 30px 22px;
+  }
+
+  .bar-chart {
+    padding: 25px 18px;
+  }
+
+  .bar-row {
+    gap: 9px;
+    grid-template-columns: 1fr;
+    margin-bottom: 26px;
+  }
+
+  .bar-label {
+    font-size: 14px;
+  }
+
+  .bar-track {
+    height: 31px;
+  }
+
+  .inequality-message {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+
+/* =========================================
+   INFORMATION BOXES
+========================================= */
+
+.information-grid {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(3, 1fr);
+  margin: 45px auto;
+  max-width: 1150px;
+}
+
+.information-box {
+  background-color: #f9f6f2;
+  border: 1px solid #ded7cf;
+  border-radius: 18px;
+  padding: 30px;
+}
+
+.information-box h3 {
+  margin-bottom: 12px;
+}
+
+.information-box p:last-child {
+  margin-bottom: 0;
+}
+.navbar {
+    width: 100%;
+    background-color: #651d32;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 7%;
+    box-sizing: border-box;
+    position: relative;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.18);
+}
+
+.nav-logo a {
+    color: #ffffff;
+    font-family: "Bebas Neue", sans-serif;
+    font-size: 28px;
+    letter-spacing: 1.5px;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links li::before,
+.nav-links li::after {
+    content: none !important;
+    display: none !important;
+}
+
+.nav-links a {
+    color: #ffffff;
+    font-family: "Oswald", sans-serif;
+    font-size: 16px;
+    letter-spacing: 0.6px;
+    text-decoration: none;
+    padding: 8px 4px;
+    border-bottom: 2px solid transparent;
+    transition: 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #f3c6cf;
+    border-bottom-color: #f3c6cf;
+}
+
+.nav-links a.active {
+    color: #ffffff;
+    border-bottom-color: #ffffff;
+}
+
+@media screen and (max-width: 900px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 16px;
+        padding: 18px 5%;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 14px 20px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+}
+
+/* =========================================
+   IMAGE CARDS
+========================================= */
+
+.image-card {
+  margin: 45px auto;
+  max-width: 1150px;
+}
+
+.image-wrapper {
+  border-radius: 22px;
+  box-shadow: 0 12px 32px rgba(55, 44, 36, 0.16);
+  overflow: hidden;
+  position: relative;
+}
+
+.image-wrapper img {
+  height: 600px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.image-caption {
+  background:
+    linear-gradient(
+      transparent,
+      rgba(30, 23, 19, 0.92)
+    );
+  bottom: 0;
+  color: white;
+  left: 0;
+  padding: 100px 35px 30px;
+  position: absolute;
+  width: 100%;
+}
+
+.image-caption h3 {
+  color: white;
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+.image-caption p {
+  font-family: Georgia, serif;
+  font-size: 15px;
+  margin-bottom: 0;
+}
+
+
+/* =========================================
+   QUOTE CARDS
+========================================= */
+
+.quote-card {
+  background-color: #56483e;
+  border-radius: 22px;
+  color: white;
+  margin: 50px auto;
+  max-width: 1000px;
+  padding: 55px;
+  position: relative;
+  text-align: center;
+}
+
+.quote-mark {
+  color: #c7a27d;
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 85px;
+  height: 60px;
+  line-height: 1;
+}
+
+.quote-card blockquote {
+  font-family: Georgia, serif;
+  font-size: clamp(23px, 3vw, 34px);
+  font-style: italic;
+  line-height: 1.5;
+  margin: 10px auto 22px;
+  max-width: 800px;
+}
+
+.quote-author {
+  color: #e1d1c0;
+  font-size: 14px;
+  letter-spacing: 1px;
+  margin-bottom: 0;
+  text-transform: uppercase;
+}
+
+
+/* =========================================
+   REFLECTION CARD
+========================================= */
+
+.reflection-card {
+  background-color: #f4eee6;
+  border: 1px solid #d9ccbd;
+  border-left: 8px solid #6a5849;
+  border-radius: 20px;
+  box-shadow: 0 9px 25px rgba(55, 44, 36, 0.08);
+  margin: 45px auto;
+  max-width: 1150px;
+  padding: 42px;
+}
+
+.reflection-card h2 {
+  margin-bottom: 22px;
+}
+
+.reflection-card p {
+  max-width: 950px;
+}
+
+
+/* =========================================
+   SOURCES PAGE
+========================================= */
+
+.source-intro-card,
+.research-note,
+.thank-you-card {
+  background-color: white;
+  border: 1px solid #ded8d0;
+  border-radius: 20px;
+  box-shadow: 0 9px 25px rgba(55, 44, 36, 0.08);
+  margin: 0 auto 35px;
+  max-width: 1150px;
+  padding: 42px;
+}
+
+.source-intro-card h2,
+.research-note h2,
+.thank-you-card h2 {
+  margin-bottom: 18px;
+}
+
+.source-intro-card p:last-child,
+.research-note p:last-child {
+  max-width: 850px;
+}
+
+.bibliography-list {
+  display: grid;
+  gap: 22px;
+  margin: 45px auto;
+  max-width: 1150px;
+}
+
+.citation-card {
+  align-items: flex-start;
+  background-color: white;
+  border: 1px solid #ded8d0;
+  border-left: 7px solid #6a5849;
+  border-radius: 18px;
+  box-shadow: 0 7px 20px rgba(55, 44, 36, 0.07);
+  display: grid;
+  gap: 25px;
+  grid-template-columns: 70px 1fr;
+  padding: 30px;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.citation-card:hover {
+  box-shadow: 0 15px 30px rgba(55, 44, 36, 0.13);
+  transform: translateY(-5px);
+}
+
+.citation-number {
+  color: #b69771;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 46px;
+  line-height: 1;
+}
+
+.source-type {
+  color: #9a7857;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.citation-card h3 {
+  font-size: 31px;
+  margin-bottom: 12px;
+}
+
+.citation {
+  color: #4a4541;
+  margin-bottom: 16px;
+  max-width: 850px;
+}
+
+.citation-card a {
+  color: #6a5849;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.citation-card a:hover {
+  color: #a67c49;
+  letter-spacing: 0.4px;
+}
+
+.research-note {
+  background-color: #f4eee6;
+  border-left: 8px solid #6a5849;
+}
+
+.thank-you-card {
+  background-color: #d9c8b4;
+  text-align: center;
+}
+
+.thank-you-icon {
+  color: #6a5849;
+  display: block;
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.thank-you-card p {
+  margin: 0 auto 25px;
+  max-width: 720px;
+}
+
+.return-button {
+  background-color: #594a3f;
+  border: 2px solid #594a3f;
+  border-radius: 30px;
+  color: white;
+  display: inline-block;
+  font-weight: 600;
+  padding: 12px 25px;
+  text-decoration: none;
+}
+
+.return-button:hover {
+  background-color: transparent;
+  color: #594a3f;
+  transform: translateY(-3px);
+}
+
+
+/* =========================================
+   EXPANDABLE DETAILS SECTIONS
+========================================= */
+
+details {
+  background-color: white;
+  border: 1px solid #ded7cf;
+  border-radius: 16px;
+  box-shadow: 0 7px 18px rgba(55, 44, 36, 0.06);
+  margin: 18px auto;
+  max-width: 1000px;
+  padding: 20px 25px;
+}
+
+summary {
+  color: #51453c;
+  cursor: pointer;
+  font-size: 21px;
+  font-weight: 600;
+}
+
+details p {
+  margin: 18px 0 0;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+  background-color: #332923;
+  color: #e8ddd3;
+  padding: 38px 24px;
+  text-align: center;
+}
+
+footer p {
+  font-size: 14px;
+  letter-spacing: 0.4px;
+  margin: 4px 0;
+}
+
+
+/* =========================================
+   TABLES
+========================================= */
+
+table {
+  background-color: white;
+  border-collapse: collapse;
+  border-radius: 18px;
+  box-shadow: 0 8px 22px rgba(55, 44, 36, 0.08);
+  margin: 40px auto;
+  max-width: 1000px;
+  overflow: hidden;
+  width: 100%;
+}
+
+th,
+td {
+  border-bottom: 1px solid #ded7cf;
+  padding: 18px 22px;
+  text-align: left;
+}
+
+th {
+  background-color: #5b4c41;
+  color: white;
+  font-size: 16px;
+  letter-spacing: 0.5px;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+tr:hover td {
+  background-color: #f6f0e9;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 900px) {
+  .topic-grid,
+  .information-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .content-two-column {
+    grid-template-columns: 1fr;
+  }
+
+  .image-wrapper img {
+    height: 480px;
+  }
+}
+
+@media (max-width: 700px) {
+  .top-section {
+    min-height: auto;
+    padding-top: 50px;
+  }
+
+  .navbar {
+    padding: 0;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+  }
+
+  .navbar li {
+    width: 100%;
+  }
+
+  .navbar a {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    justify-content: center;
+    padding: 14px;
+    width: 100%;
+  }
+
+  .navbar a:hover,
+  .navbar a.active {
+    border-bottom-color: #c8a47e;
+  }
+
+  main {
+    padding: 35px 16px 60px;
+  }
+
+  .intro-card,
+  .text-card,
+  .highlight-card,
+  .reflection-card,
+  .source-intro-card,
+  .research-note,
+  .thank-you-card {
+    padding: 30px 24px;
+  }
+
+  .topic-grid,
+  .information-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .citation-card {
+    grid-template-columns: 1fr;
+    padding: 25px;
+  }
+
+  .citation-number {
+    font-size: 38px;
+  }
+
+  .image-wrapper img {
+    height: 390px;
+  }
+
+  .image-caption {
+    padding: 80px 22px 22px;
+  }
+
+  .quote-card {
+    padding: 42px 25px;
+  }
+}
+
+@media (max-width: 450px) {
+  body {
+    font-size: 16px;
+  }
+
+  h1 {
+    font-size: 49px;
+  }
+
+  h2 {
+    font-size: 39px;
+  }
+
+  .image-wrapper img {
+    height: 320px;
+  }
+
+  .source-intro-card,
+  .research-note,
+  .thank-you-card,
+  .intro-card,
+  .text-card,
+  .highlight-card,
+  .reflection-card {
+    border-radius: 16px;
+    padding: 25px 19px;
+  }
+  /* =========================================
+   DIABETES DATA GRAPH
+========================================= */
+
+.diabetes-data-section {
+  background-color: #fffafa;
+  border: 1px solid #e8c8ce;
+  border-radius: 24px;
+  box-shadow: 0 12px 32px rgba(83, 18, 31, 0.1);
+  margin: 50px auto;
+  max-width: 1150px;
+  padding: 48px;
+}
+
+.data-heading {
+  margin-bottom: 40px;
+  max-width: 850px;
+}
+
+.data-heading .section-label {
+  margin-bottom: 8px;
+}
+
+.data-heading h2 {
+  color: #76182a;
+  margin-bottom: 18px;
+}
+
+.data-heading p:last-child {
+  color: #533b40;
+  margin-bottom: 0;
+}
+
+
+/* Chart and callout layout */
+
+.data-visual {
+  align-items: stretch;
+  display: grid;
+  gap: 35px;
+  grid-template-columns: 1.7fr 0.9fr;
+}
+
+
+/* Horizontal bar chart */
+
+.bar-chart {
+  background-color: #f9ecee;
+  border: 1px solid #ebcbd1;
+  border-radius: 20px;
+  padding: 34px;
+}
+
+.bar-row {
+  align-items: center;
+  display: grid;
+  gap: 18px;
+  grid-template-columns: 175px 1fr;
+  margin-bottom: 24px;
+}
+
+.bar-label {
+  color: #542f37;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.bar-track {
+  background-color: #ead5d9;
+  border-radius: 50px;
+  height: 34px;
+  overflow: hidden;
+  position: relative;
+}
+
+.bar-fill {
+  align-items: center;
+  animation: growBar 1.2s ease forwards;
+  background:
+    linear-gradient(
+      90deg,
+      #8f1d32,
+      #bd4055
+    );
+  border-radius: 50px;
+  display: flex;
+  height: 100%;
+  justify-content: flex-end;
+  min-width: 58px;
+  padding-right: 11px;
+  width: var(--bar-width);
+}
+
+.bar-fill span {
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.overall-row {
+  border-bottom: 1px solid #dfbfc5;
+  margin-bottom: 28px;
+  padding-bottom: 28px;
+}
+
+.overall-row .bar-fill {
+  background:
+    linear-gradient(
+      90deg,
+      #5f1221,
+      #8f1d32
+    );
+}
+
+.chart-note {
+  color: #795d62;
+  font-family: Georgia, serif;
+  font-size: 13px;
+  font-style: italic;
+  margin: 8px 0 0;
+  text-align: right;
+}
+
+
+/* Animation */
+
+@keyframes growBar {
+  from {
+    width: 0;
+  }
+
+  to {
+    width: var(--bar-width);
+  }
+}
+
+
+/* Missing-data callout */
+
+.data-callout {
+  background-color: #7b182b;
+  border-radius: 20px;
+  color: white;
+  padding: 34px;
+  position: relative;
+}
+
+.data-callout::before {
+  border-bottom: 18px solid transparent;
+  border-right: 22px solid #7b182b;
+  border-top: 18px solid transparent;
+  content: "";
+  left: -21px;
+  position: absolute;
+  top: 80px;
+}
+
+.callout-icon {
+  align-items: center;
+  background-color: #f5c6ce;
+  border-radius: 50%;
+  color: #76182a;
+  display: flex;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 32px;
+  height: 52px;
+  justify-content: center;
+  margin-bottom: 20px;
+  width: 52px;
+}
+
+.callout-label {
+  color: #f1bcc5;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.data-callout h3 {
+  color: white;
+  font-size: 31px;
+  margin-bottom: 18px;
+}
+
+.data-callout p {
+  color: #fff1f3;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+
+/* Main takeaway */
+
+.inequality-message {
+  align-items: center;
+  background-color: #f0cfd5;
+  border-left: 7px solid #8f1d32;
+  border-radius: 16px;
+  display: flex;
+  gap: 22px;
+  margin-top: 32px;
+  padding: 24px 28px;
+}
+
+.message-number {
+  color: #7b182b;
+  flex-shrink: 0;
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 55px;
+  line-height: 1;
+}
+
+.inequality-message p {
+  color: #4b2930;
+  font-size: 18px;
+  font-weight: 500;
+  margin: 0;
+}
+
+.data-source {
+  color: #81676c;
+  font-family: Georgia, serif;
+  font-size: 13px;
+  font-style: italic;
+  margin: 20px 0 0;
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 850px) {
+  .data-visual {
+    grid-template-columns: 1fr;
+  }
+
+  .data-callout::before {
+    border-bottom: 22px solid #7b182b;
+    border-left: 18px solid transparent;
+    border-right: 18px solid transparent;
+    border-top: 0;
+    left: 45px;
+    top: -20px;
+  }
+}
+
+@media (max-width: 600px) {
+  .diabetes-data-section {
+    padding: 30px 22px;
+  }
+
+  .bar-chart {
+    padding: 25px 18px;
+  }
+
+  .bar-row {
+    gap: 9px;
+    grid-template-columns: 1fr;
+    margin-bottom: 26px;
+  }
+
+  .bar-label {
+    font-size: 14px;
+  }
+
+  .bar-track {
+    height: 31px;
+  }
+
+  .inequality-message {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+.research-quote {
+  background-color: #f8e7e9;
+  border-left: 7px solid #8f1d32;
+  border-radius: 16px;
+  margin: 35px auto;
+  max-width: 900px;
+  padding: 30px 35px;
+}
+
+.research-quote p {
+  color: #4b2930;
+  font-family: Georgia, serif;
+  font-size: 22px;
+  font-style: italic;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.research-quote cite {
+  color: #7b4c55;
+  display: block;
+  font-size: 14px;
+  font-style: normal;
+}
+}
