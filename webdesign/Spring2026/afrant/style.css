@@ -1,0 +1,50 @@
+/*
+selector {
+  property: value; 
+  }
+*/
+@import url('https://fonts.googleapis.com/css2?family=Saira+Stencil:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Loved+by+the+King&family=Saira+Stencil:ital,wght@0,100..900;1,100..900&display=swap');
+html {
+  background-color: #f7dca1; 
+  }
+  ul {
+  color: #ab9d80; 
+  text-align: center;
+  }
+  a {
+  color: #ab9d80; 
+  text-align: center;
+  }
+  
+  h1 {
+  font-family: "Saira Stencil", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+    background-color: #d6bf8b;
+    text-align: center;
+}
+img{
+    border: 15px solid black;
+    width: 100%;
+    
+}
+h6{
+    color: #8a8a8a;
+    text-align: center;
+}
+p{
+    font-family: Georgia, serif;
+    text-align: center;
+}
+hr{
+    color:#f7dca1;
+}
+.center{
+    text-align:center;
+    margin-left:30%;
+    margin-right:30%;
+}
