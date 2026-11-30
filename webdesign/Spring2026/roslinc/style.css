@@ -1,0 +1,46 @@
+
+
+
+img { 
+    width:70%;
+    overflow:hidden;
+}
+
+
+body {
+  background-image: url("https://i.pinimg.com/736x/2d/ba/fb/2dbafb6469e2b4f7fd578e42eb04f8db.jpg");
+}
+
+ul li a {
+  color:#34b4eb ;
+}
+
+/* Optional: Keep them yellow even after they are clicked */
+ul li a:visited {
+  color: #34b4eb
+}
+  
+
+  font-family: "Instrument Serif", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+ol {
+  color:#34b4eb ; 
+}
+
+body {
+  cursor: url('https://artwork.neocities.org/pixels/cursors/snoopy2.gif'), auto;
+}
+
+
+.monkey {
+    width: 30%;
+}
+
+
+.kitty {
+    width: 100%;
+    height: 100%;
+}
