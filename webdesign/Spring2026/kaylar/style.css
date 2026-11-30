@@ -1,0 +1,47 @@
+/*
+selector {
+  property: value; 
+  }
+*/
+/*#43523c*/
+body {
+    background-color: #e3dbcc;
+}
+h1 {
+    font-family: Sekuya;
+    text-align: right;
+    color: #c6c7b7;
+     background-color: #59563e;
+}
+.headings{
+    font-family: Josefin Sans;
+    color: #c6c7b7;
+    background-color: #59563e;
+}
+ul, li, a {
+    font-family: Josefin Sans;
+    color: #3b321d;
+    text-align: center;
+}
+img {
+    width: 40%;
+    height: auto;
+}
+
+.edmonia {
+    float: left;
+}
+.forever-free {
+    float: left;
+}
+.old-arrow {
+    float: right;
+}
+p {
+    font-family: Josefin Sans;
+    color: #3b321d;
+}
+#edmonia-paragraph, #old-arrow-paragraph, #forever-free-paragraph {
+    font-size: 16pt;
+    margin-left: -20px;
+}
