@@ -1,0 +1,101 @@
+body {
+    background-color: #FFDBDA;
+    padding: 30px;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    background-color: #604D53;
+}
+
+li a {
+    display: block;
+    color: black;
+    padding: 40px 250px;
+    font-size: 300%;
+}
+
+li a:hover {
+    color: white;
+}
+
+.title h1 {
+    color: #black;
+    font-size: 700%;
+    margin: 0;
+}
+
+h3 {
+    font-size: 300%;
+}
+
+p {
+   font-size: 200%;
+}
+
+.title img {
+    margin-left: auto;
+    width: 370px;
+}
+
+.title {
+    background-color: #9DA3A4;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+}
+
+.ge img {
+    margin-left: auto;
+    width: 370px;
+}
+
+.ge {
+    background-color: #9DA3A4;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+} 
+
+.getext {
+  display: flex;
+  flex-direction: column; /* THIS stacks the name + sentence */
+  max-width: 60%;
+}
+
+.btn {
+  padding: 8px 16px;
+  background-color: black;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.btn:hover {
+  background-color: #333;
+}
+
+.image img {
+  width: 300px; /* adjust as needed */
+  height: auto;
+}
+
+.ab img {
+    margin-left: auto;
+    width: 370px;
+}
+
+.ab {
+    background-color: #9DA3A4;
+    display: flex;
+    align-items: center;
+    padding: 20px;
+} 
+
+.abtext {
+  display: flex;
+  flex-direction: column; /* THIS stacks the name + sentence */
+  max-width: 60%;
+}
