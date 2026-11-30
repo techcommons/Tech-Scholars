@@ -1,0 +1,48 @@
+/*
+selector {
+  property: value; 
+  }
+*/
+
+.anne-bradstreet-info-photo img {
+    width: 300px;
+    border: 10px solid pink;
+    padding: 0px;
+    text-align:center;
+}
+.anne-bradstreet-info-photo img{
+    width:80%;
+}
+#anne-bradstreet-home-photo img{
+    width: 500px;
+    border: 10px solid pink;
+    padding: 0px;
+    text-align:center;
+}
+#anne-bradstreet-home-photo img{
+    width:100%;
+}
+body{
+    background-color:lightblue;
+    padding: 20px;
+}
+ul{
+    list-style-type:none;
+    display:flex;
+    background-color:pink;
+}
+li a{
+    display:block;
+    color:yellow;
+    padding:25px 25px;
+    font-size:200%;
+}
+
+li a:hover{
+    color:violet;
+
+}
+body{
+  
+    color: rgb(144, 54, 186);
+}
