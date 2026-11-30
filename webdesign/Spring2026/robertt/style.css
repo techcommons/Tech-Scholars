@@ -1,0 +1,129 @@
+/*
+Background Image Credits:
+Surrender of Lord Cornwallis, John Trumbull. 1820
+Washington Crossing the Delaware, Emanuel Leutze. 1851
+Declaration of Independence, John Trumbull. 1817
+*/
+
+#navbar {
+    list-style-type:none;
+    background-color:#5E5E5E;
+    overflow:hidden;
+    position:sticky;
+    top:16px;
+    z-index:3;
+}
+#navbar li {
+    padding:10px;
+    float:left;
+}
+#navbar li a {
+    display: block;
+    text-decoration:none;
+    font-size:20px;
+    color:white;
+}
+#navbar li:hover {
+    background-color:black;
+}
+
+.mainbody h1,h2,h3 {
+    text-align:center;
+}
+.mainbody p {
+    text-indent:20px;
+}
+.center {
+    block:200px;
+    border-top:10px solid black;
+    border-bottom:10px solid black;
+    margin-left:30%;
+    margin-right:30%;
+    padding-left:3%;
+    padding-right:3%;
+    background-color:#303030;
+}
+#sourcelink a, p a, h2 a, h5 a, h4 a {
+    color:white;
+}
+h5 a, h4 a, p a, h2 a{
+    text-decoration:none;
+}
+h5 a:hover, h4 a:hover, h2 a:hover, p a:hover{
+    text-decoration:underline;
+}
+#index {
+    color:white;
+    background-image:url("https://i.postimg.cc/5ycyqtt6/paintings.png");
+    background-repeat:no-repeat;
+    background-size:100%;
+    background-position:0% 0%;
+    background-color:rgb(28, 28, 28);
+    background-attachment:fixed;
+    background-position:-25%;
+}
+body {
+    font-family:georgia;
+    color:white;
+    background-color:#1f1e1e;
+}
+h2 a {
+    text-decoration:none;
+}
+.caption {
+    font-family:arial;
+    margin-top:1px;
+}
+#edenton, #engraving, #mow, #play, #broadside, #letter {
+    width:100%;
+    margin-bottom:1px;
+    border: 5px solid gray;
+}
+#edenton, #engraving, #play, #broadside, #letter {
+    border-radius:2%;
+}
+#mow {
+    border-radius:50%;
+}
+.center {
+    position: relative;
+    z-index:1;
+}
+.columned {
+    column-count: 2;
+    column-width: 30%;
+    column-gap: 7%;
+}
+.three {
+    column-count: 3;
+    column-width: 30%;
+    column-gap: 7%;
+}
+.acenter {
+    block:200px;
+    border-top:10px solid black;
+    border-bottom:10px solid black;
+    margin-left:20%;
+    margin-right:20%;
+    padding-left:3%;
+    padding-right:3%;
+    padding-bottom:1%;
+    background-color:#303030;
+}
+.bcenter {
+    block:200px;
+    border-top:10px solid black;
+    border-bottom:10px solid black;
+    margin-left:10%;
+    margin-right:10%;
+    padding-left:3%;
+    padding-right:3%;
+    padding-bottom:1%;
+    background-color:#303030;
+}
+#creditpage img {
+    width:100%;
+}
+#yay {
+    text-align:bottom;
+}
