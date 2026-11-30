@@ -1,0 +1,214 @@
+/*
+selector {
+  property: value; 
+  }
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+
+body{
+    font-family: "Arimo", sans-serif;
+  font-optical-sizing:auto;
+  font-weight: <weight>;
+  font-style: normal;
+  font-size:18px;
+    color:#8f0e0e;
+    background-color:beige;
+    text-align:center;
+}
+
+header{
+    background-image:url("https://live.staticflickr.com/7724/17320447305_3d90b93a08_b.jpg");
+    text-align:center;
+    padding:7%;
+    font-size:30px;
+    opacity:0.5;
+}
+
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #8f0e0e;
+  opacity:0.8;
+  
+}
+
+ul li {
+  float:left;
+}
+
+ul li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color: #8f0e0e;
+}
+
+h2{
+    color:darkred;
+}
+
+.intro{
+    flex: 70%;
+  background-color: white;
+  padding: 20px;
+  
+}
+
+.test{
+    flex: 30%;
+  background-color: lightyellow;
+  padding: 20px;
+  flex:left;
+}
+
+.container{
+    display: flex;
+    flex-wrap:flex;
+    border:6px solid darkred;
+    margin:5%;
+    
+}
+
+.container2{
+    display: flex;
+    flex-wrap:flex;
+    border:6px solid darkred;
+    margin:5%;
+}
+
+.theamericanredcross{
+  background-color: white;
+  width:40%;
+  padding:70px;
+  float:right;
+  font-size:20px;
+}
+
+.imagebox1{
+    width:40%;
+    float:left;
+}
+
+.poster1{
+    width:100%;
+    margin:10%;
+    margin-top:25px;
+}
+
+.caption1{
+    width:100%;
+    margin:10%;
+}
+
+.poster2{
+    width:100%;
+    margin:auto;
+    
+}
+
+.container3{
+    display: flex;
+    flex-wrap:flex;
+    border:6px solid darkred;
+    margin:5%;
+}
+
+.dailylifefornurses{
+  background-color: white;
+  width:50%;
+  padding:20px;
+  float:right;
+  font-size:20px;
+}
+
+.imagebox2{
+    width:30%;
+    float:left;
+}
+
+.letter{
+    width:100%;
+    margin:30%;
+}
+
+.caption2{
+    width:100%;
+    margin:30%;
+}
+
+.container4{
+    display: flex;
+    flex-wrap:flex;
+    border:6px solid darkred;
+    margin:5%;
+}
+
+.medicaltechnologyduringwwi{
+  background-color: white;
+  width:70%;
+  padding:20px;
+  float:right;
+}
+
+.nurses1{
+    margin:auto;
+    width:100%;
+}
+
+.poster3{
+    margin:auto:
+    width:99%;
+}
+
+
+
+.container{
+    display: flex;
+    flex-wrap:flex;
+    border:6px solid darkred;
+    margin:5%;
+    
+}
+
+.beatricemacdonald{
+    background-color:lightyellow;
+    padding:20px;
+}
+
+.elaineroe{
+    background-color:#f7e6a8;
+    padding:20px;
+}
+
+.ellenainsworth{
+    background-color:#f7e6a8;
+    padding:20px;
+}
+
+.rubybradley{
+    background-color:lightyellow;
+    padding:20px;
+}
+
+.honorablementions{
+    column-count:2;
+    margin:10%;
+}
+
+h3{
+    color:darkred;
+}
+
+img{
+    border:5px solid darkred;
+    width:100%;
+}
