@@ -1,0 +1,68 @@
+/*
+selector {
+  property: value; 
+  }
+*/
+/*gen*/
+
+body {
+    background-color:#3c0008;
+}
+
+body {
+    text-align:center;
+}
+
+body {
+  font-family: "Figtree", sans-serif;
+}
+
+body {
+    color:white;
+}
+
+p {
+    color:white;
+}
+/*index*/
+p {
+  border: 2px white; 
+  padding: 5px;           
+  display: inline-block; 
+}
+h1 {
+    color:white;
+}
+
+ul{
+    color:white;
+}
+
+
+/*info*/
+h2 {
+    color:white;
+}
+
+a {
+    color:white;
+}
+
+img {
+    width:50%
+    height:50%;
+}
+
+/*buttons*/
+button {
+  background-color: #800e13; 
+  color: white;              
+  padding: 10px 20px;        
+  border: none;              
+  border-radius: 5px;        
+  cursor: pointer;          
+  font-size: 16px;          
+}
+button:hover {
+    color:#ad2831;
+}
