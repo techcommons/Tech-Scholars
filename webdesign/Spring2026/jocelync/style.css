@@ -1,0 +1,131 @@
+/*
+selector {
+  property: value; 
+  }
+*/
+
+body{
+    background-color: #aabfb0
+}
+
+body, html {
+  height: 100%;
+  margin: 0;
+}
+
+.back_image{
+    background-image: url("https://cms-wams-prod.nyhistory.org/wp-content/uploads/2026/01/EI_23_FivePoints-300x224-1.jpg");
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat;
+    height: 30vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+h1{
+    font-size:400%;
+    text-align: center;
+    font-family: 'Pixelify Sans';
+    -webkit-text-stroke: 2px white;
+}
+
+.navbar{
+    position: sticky;
+    top: 0;
+}
+.navbar ul{
+    font-family: 'Pixelify Sans';
+    display: flex;
+    margin: 0;
+    padding: 0;
+    background-color: #333333;
+    
+}
+
+.navbar li{
+    display: flex;
+    list-style: none;
+    border-right: 1px solid #bbbbbb;
+    background-color: #bf6363;
+}
+.navbar li:last-child {
+    border-right: none;
+}
+.navbar li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.navbar li a:hover {
+    background-color: #111111;
+}
+
+
+
+.image-text-portion{
+    text-align:center;
+}
+
+.image-text-portion:active #index-para{
+    opacity:1;
+}
+
+#corn-invention{
+    width:25%;
+    height:25%;
+    border:black solid 3px;
+    border-radius: 10px;
+}
+
+#corn-invention:hover{
+    opacity:0.75;
+}
+p{
+    font-size:30px;
+}
+#index-para{
+    opacity:0;
+    transition: .5s ease;
+    margin: 0 50px 50px;
+}
+
+p::first-letter{
+    color:red;
+    font-style:italic;
+    font-size:70px;
+    font-family:'Pixelify Sans';
+}
+
+h4{
+    text-align: center;
+    font-size:30px;
+}
+
+
+p1{
+    margin:200px 200px 0px 0px;
+    font-family: 'Pixelify Sans';
+    color:#fc0b03;
+    float: right;
+    font-size:300%;
+}
+#charlotte-smith{
+    float:left;
+    height:50%;
+    margin: 20px 20px 0px 10px;
+    border: black solid 3px;
+    border-radius: 10px;
+}
+
+#patent{
+    float:right;
+    height:75%;
+    margin: 20px 20px 0px 10px;
+    border: black solid 3px;
+    border-radius: 10px;
+}
