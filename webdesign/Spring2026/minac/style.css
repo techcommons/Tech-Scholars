@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Fascinate+Inline&family=Poller+One&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Story+Script&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Double:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Delius&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Delicious+Handrawn&display=swap');
+
+body{
+    background-color:gray;
+}
+
+.navbar{
+    text-align:center;
+    font-family:Courier;
+    font-weight:bold;
+    font-size:30px;
+    background-color:lightgray;
+    border-radius:10px;
+    position:fixed;
+    top:0px;
+    width:100%;
+}
+.navbar a:hover{
+    background-color:darkgray;
+}
+
+li{
+    display:inline;
+    padding:100px;
+}
+li a{
+    color:black;
+}
+
+h1{
+    text-align:center;
+    font-family: "Fascinate Inline";
+    font-weight: 400;
+    font-style: normal;
+    font-size:70px;
+    margin:90px;
+}
+
+h2{
+    text-align:center;
+    font-family: "Story Script", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size:40px;
+}
+
+h4{
+    text-align:center;
+    font-family: "Bitcount Grid Double", system-ui;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+    font-size:30px;
+}
+.intro{
+    font-family: "Delius", cursive;
+    font-weight: 400;
+    font-style: normal;
+    text-align:center;
+    font-size:24px;
+}
+
+.sources{
+    margin:110px;
+    font-size:20px;
+    border:2px dashed black;
+}
+
+h3{
+    text-align:center;
+    font-family: "Bitcount Grid Double", system-ui;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+    font-variation-settings:
+    "slnt" 0,
+    "CRSV" 0.5,
+    "ELSH" 0,
+    "ELXP" 0;
+    font-size:50px;
+}
+
+p{
+    font-family: "Delius", cursive;
+    font-weight: 400;
+    font-style: normal;
+    text-align:center;
+    font-size:30px;
+}
+
+figcaption{
+    text-align:center;
+    font-size:30px;
+    font-family: "Delicious Handrawn", cursive;
+    font-weight: 400;
+    font-style: normal;
+    margin:10px;
+}
