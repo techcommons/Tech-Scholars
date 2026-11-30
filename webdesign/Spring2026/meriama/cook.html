@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Healthy Arab Cookbook</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <style>
+        :root {
+            --burgundy: #72162a;
+            --dark-burgundy: #4f0d1b;
+            --rose: #a9364d;
+            --light-rose: #f5dce1;
+            --cream: #fffaf5;
+            --gold: #d6a54a;
+            --text: #442c31;
+            --white: #ffffff;
+            --border: #e9c8cf;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: var(--cream);
+            color: var(--text);
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.7;
+        }
+
+        img {
+            display: block;
+            max-width: 100%;
+        }
+
+        /* HEADER */
+
+        .top-section {
+            background:
+                linear-gradient(
+                    rgba(79, 13, 27, 0.9),
+                    rgba(114, 22, 42, 0.92)
+                ),
+                url("images/maqluba.jpg") center/cover;
+            color: var(--white);
+            padding: 70px 7% 0;
+        }
+
+        .title-area {
+            max-width: 900px;
+            padding-bottom: 55px;
+        }
+
+        .small-heading {
+            color: #ffd5dc;
+            font-family: "Oswald", sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 2.5px;
+            margin-bottom: 14px;
+            text-transform: uppercase;
+        }
+
+        .top-section h1 {
+            font-family: "Bebas Neue", sans-serif;
+            font-size: clamp(55px, 9vw, 100px);
+            letter-spacing: 1px;
+            line-height: 0.9;
+            margin-bottom: 20px;
+        }
+
+        .subtitle {
+            color: #ffe9ed;
+            font-family: "Playfair Display", serif;
+            font-size: clamp(20px, 3vw, 28px);
+            margin-bottom: 10px;
+        }
+
+        .author {
+            color: #f2bac5;
+            font-family: "Oswald", sans-serif;
+            font-size: 15px;
+            letter-spacing: 1px;
+        }
+
+        /* NAVIGATION */
+
+        .navbar {
+            background: var(--dark-burgundy);
+            margin-left: -7vw;
+            margin-right: -7vw;
+            padding: 0 7%;
+        }
+
+        .navbar ul {
+            display: flex;
+            flex-wrap: wrap;
+            list-style: none;
+        }
+
+        .navbar li {
+            list-style: none;
+        }
+
+        .navbar li::before,
+        .navbar li::after {
+            content: none !important;
+            display: none !important;
+        }
+
+        .navbar a {
+            color: var(--white);
+            display: block;
+            font-family: "Oswald", sans-serif;
+            font-size: 14px;
+            padding: 17px 16px;
+            text-decoration: none;
+            transition: background 0.25s;
+        }
+
+        .navbar a:hover,
+        .navbar a.active {
+            background: var(--rose);
+        }
+
+        /* INTRODUCTION */
+
+        main {
+            max-width: 1250px;
+            margin: auto;
+            padding: 65px 22px;
+        }
+
+        .intro {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            margin-bottom: 60px;
+            padding: 45px;
+            position: relative;
+        }
+
+        .intro::before {
+            background: var(--gold);
+            border-radius: 20px;
+            content: "";
+            height: 6px;
+            left: 45px;
+            position: absolute;
+            top: 0;
+            width: 100px;
+        }
+
+        .section-label {
+            color: var(--rose);
+            font-family: "Oswald", sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+        }
+
+        .intro h2 {
+            color: var(--burgundy);
+            font-family: "Playfair Display", serif;
+            font-size: clamp(31px, 5vw, 46px);
+            line-height: 1.2;
+            margin-bottom: 18px;
+        }
+
+        .intro p {
+            font-size: 17px;
+            max-width: 900px;
+        }
+
+        /* QUICK NAVIGATION */
+
+        .dish-navigation {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+            margin-bottom: 60px;
+        }
+
+        .dish-navigation a {
+            background: var(--light-rose);
+            border: 1px solid var(--border);
+            border-radius: 30px;
+            color: var(--burgundy);
+            font-family: "Oswald", sans-serif;
+            font-weight: 600;
+            padding: 10px 19px;
+            text-decoration: none;
+            transition: 0.25s;
+        }
+
+        .dish-navigation a:hover {
+            background: var(--burgundy);
+            color: var(--white);
+        }
+
+        /* RECIPE SECTION */
+
+        .recipe {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 28px;
+            margin-bottom: 60px;
+            overflow: hidden;
+        }
+
+        .recipe-hero {
+            display: grid;
+            grid-template-columns: minmax(300px, 1fr) 1fr;
+            min-height: 430px;
+        }
+
+        .recipe:nth-of-type(even) .recipe-image-wrap {
+            order: 2;
+        }
+
+        .recipe-image-wrap {
+            background: #eadadd;
+            min-height: 430px;
+            overflow: hidden;
+        }
+
+        .recipe-image-wrap img {
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s;
+            width: 100%;
+        }
+
+        .recipe:hover .recipe-image-wrap img {
+            transform: scale(1.035);
+        }
+
+        .recipe-summary {
+            align-items: flex-start;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 48px;
+        }
+
+        .country-label {
+            background: var(--burgundy);
+            border-radius: 30px;
+            color: var(--white);
+            display: inline-block;
+            font-family: "Oswald", sans-serif;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            margin-bottom: 17px;
+            padding: 7px 15px;
+            text-transform: uppercase;
+        }
+
+        .recipe-summary h2 {
+            color: var(--burgundy);
+            font-family: "Playfair Display", serif;
+            font-size: clamp(40px, 6vw, 60px);
+            line-height: 1;
+            margin-bottom: 19px;
+        }
+
+        .recipe-description {
+            font-size: 16px;
+            margin-bottom: 25px;
+        }
+
+        .recipe-facts {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .fact {
+            background: var(--light-rose);
+            border-radius: 10px;
+            color: var(--dark-burgundy);
+            font-family: "Oswald", sans-serif;
+            font-size: 14px;
+            padding: 9px 14px;
+        }
+
+        /* RECIPE DETAILS */
+
+        .recipe-details {
+            border-top: 1px solid var(--border);
+            display: grid;
+            gap: 40px;
+            grid-template-columns: 0.8fr 1.2fr;
+            padding: 48px;
+        }
+
+        .details-column h3 {
+            color: var(--burgundy);
+            font-family: "Playfair Display", serif;
+            font-size: 27px;
+            margin-bottom: 17px;
+        }
+
+        .ingredients {
+            padding-left: 20px;
+        }
+
+        .ingredients li {
+            margin-bottom: 9px;
+        }
+
+        .steps {
+            list-style: none;
+            counter-reset: recipe-step;
+        }
+
+        .steps li {
+            counter-increment: recipe-step;
+            margin-bottom: 19px;
+            min-height: 44px;
+            padding-left: 58px;
+            position: relative;
+        }
+
+        .steps li::before {
+            align-items: center;
+            background: var(--burgundy);
+            border-radius: 50%;
+            color: var(--white);
+            content: counter(recipe-step);
+            display: flex;
+            font-family: "Oswald", sans-serif;
+            font-weight: 600;
+            height: 40px;
+            justify-content: center;
+            left: 0;
+            position: absolute;
+            top: 0;
+            width: 40px;
+        }
+
+        /* HEALTHIER BOXES */
+
+        .health-section {
+            background: #fff6f2;
+            border-top: 1px solid var(--border);
+            display: grid;
+            gap: 25px;
+            grid-template-columns: 1fr 1fr;
+            padding: 38px 48px 48px;
+        }
+
+        .health-box {
+            background: var(--white);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 25px;
+        }
+
+        .health-box h3 {
+            color: var(--burgundy);
+            font-family: "Oswald", sans-serif;
+            font-size: 22px;
+            margin-bottom: 11px;
+        }
+
+        .health-box ul {
+            padding-left: 20px;
+        }
+
+        .health-box li {
+            margin-bottom: 7px;
+        }
+
+        .plate-box {
+            border-left: 6px solid var(--gold);
+        }
+
+        .plate-row {
+            display: grid;
+            gap: 9px;
+            grid-template-columns: repeat(2, 1fr);
+            margin-top: 16px;
+        }
+
+        .plate-item {
+            background: var(--light-rose);
+            border-radius: 9px;
+            font-size: 14px;
+            padding: 10px;
+            text-align: center;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: var(--dark-burgundy);
+            color: var(--white);
+            padding: 32px 20px;
+            text-align: center;
+        }
+
+        footer p {
+            color: #f4cbd2;
+            margin-top: 5px;
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 850px) {
+            .recipe-hero,
+            .recipe-details,
+            .health-section {
+                grid-template-columns: 1fr;
+            }
+
+            .recipe:nth-of-type(even) .recipe-image-wrap {
+                order: 0;
+            }
+
+            .recipe-image-wrap {
+                min-height: 320px;
+            }
+
+            .recipe-summary,
+            .recipe-details,
+            .health-section {
+                padding: 32px;
+            }
+        }
+
+        @media (max-width: 700px) {
+            .navbar ul {
+                flex-direction: column;
+            }
+
+            .navbar a {
+                border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+            }
+
+            .intro {
+                padding: 34px 25px;
+            }
+
+            .intro::before {
+                left: 25px;
+            }
+
+            .recipe-summary,
+            .recipe-details,
+            .health-section {
+                padding: 26px 22px;
+            }
+
+            .plate-row {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="top-section">
+
+    <div class="title-area">
+
+        <p class="small-heading">
+            A Dive into the Social Determinants of Health
+        </p>
+
+        <h1>Healthy Arab Cookbook</h1>
+
+        <p class="subtitle">
+            Traditional flavors with balanced, practical alternatives
+        </p>
+
+        <p class="author">
+            By Meriam Alamarie
+        </p>
+
+    </div>
+
+    <nav class="navbar" aria-label="Main navigation">
+
+        <ul>
+            <li>
+                <a href="index.html">Home</a>
+            </li>
+
+            <li>
+                <a href="info.html">
+                    Diabetes: The Issue at Hand
+                </a>
+            </li>
+
+           
+
+            <li>
+                <a href="houseec.html">
+                    The Next Step Forward
+                </a>
+            </li>
+
+            <li>
+                <a class="active" href="cook.html">
+                    Cookbook
+                </a>
+            </li>
+
+            <li>
+                <a href="sources.html">
+                    Sources
+                </a>
+            </li>
+        </ul>
+
+    </nav>
+
+</header>
+
+<main>
+
+    <section class="intro">
+
+        <p class="section-label">
+            Culture, Nutrition and Balance
+        </p>
+
+        <h2>
+            Healthy eating does not mean giving up traditional food.
+        </h2>
+
+        <p>
+            These recipes preserve the flavors and cultural meaning of
+            familiar Arab dishes while showing practical ways to reduce
+            excess oil, refined carbohydrates, salt and added sugar.
+            Portions can also be balanced with vegetables, protein and
+            whole-food carbohydrates.
+        </p>
+
+    </section>
+
+    <nav class="dish-navigation" aria-label="Cookbook recipes">
+        <a href="#maqluba">Maqluba</a>
+        <a href="#shawarma">Shawarma</a>
+        <a href="#mansaf">Mansaf</a>
+        <a href="#mandi">Mandi</a>
+        <a href="#knafeh">Knafeh</a>
+    </nav>
+
+    <!-- MAQLUBA -->
+
+    <article class="recipe" id="maqluba">
+
+        <div class="recipe-hero">
+
+            <div class="recipe-image-wrap">
+                <img
+                    src="images/maqluba.jpg"
+                    alt="A serving of Palestinian maqluba with rice, vegetables and chicken"
+                >
+            </div>
+
+            <div class="recipe-summary">
+
+                <span class="country-label">
+                    Palestine
+                </span>
+
+                <h2>Maqluba</h2>
+
+                <p class="recipe-description">
+                    Maqluba is a layered rice, vegetable and meat dish whose
+                    name means "upside down." The finished pot is flipped onto
+                    a serving platter before eating.
+                </p>
+
+                <div class="recipe-facts">
+                    <span class="fact">Serves 6</span>
+                    <span class="fact">Preparation: 25 minutes</span>
+                    <span class="fact">Cooking: 55 minutes</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="recipe-details">
+
+            <section class="details-column">
+
+                <h3>Ingredients</h3>
+
+                <ul class="ingredients">
+                    <li>2 cups basmati rice, rinsed</li>
+                    <li>1 pound skinless chicken breast or thighs</li>
+                    <li>1 small eggplant, sliced</li>
+                    <li>1 small cauliflower, cut into fourths</li>
+                    <li>1 tomato, sliced</li>
+                    <li>1 onion, chopped</li>
+                    <li>3 cups low-sodium chicken broth</li>
+                    <li>1 teaspoon allspice</li>
+                    <li>½ teaspoon cinnamon</li>
+                    <li>½ teaspoon turmeric</li>
+                    <li>2 tablespoons olive oil</li>
+                    <li>Salt and pepper to taste</li>
+                </ul>
+
+            </section>
+
+            <section class="details-column">
+
+                <h3>Step-by-Step Instructions</h3>
+
+                <ol class="steps">
+                    <li>
+                        Heat the oven to 425°F. Lightly brush the eggplant and
+                        cauliflower with olive oil.
+                    </li>
+
+                    <li>
+                        Roast the vegetables for 20 to 25 minutes, turning once,
+                        instead of deep-frying them.
+                    </li>
+
+                    <li>
+                        Season the chicken with allspice, cinnamon, turmeric,
+                        salt and pepper.
+                    </li>
+
+                    <li>
+                        Cook the onion and chicken in a large pot until the
+                        chicken is lightly browned.
+                    </li>
+
+                    <li>
+                        Remove the chicken. Arrange the tomato, chicken,
+                        cauliflower and eggplant in layers inside the pot.
+                    </li>
+
+                    <li>
+                        Spread the rinsed rice evenly over the vegetables and
+                        chicken.
+                    </li>
+
+                    <li>
+                        Pour in the broth. Cover and cook over low heat for
+                        approximately 35 minutes.
+                    </li>
+
+                    <li>
+                        Let the pot rest for 10 minutes. Place a large platter
+                        over the pot and carefully flip the maqluba.
+                    </li>
+                </ol>
+
+            </section>
+
+        </div>
+
+        <div class="health-section">
+
+            <section class="health-box">
+
+                <h3>Healthier Alterations</h3>
+
+                <ul>
+                    <li>Roast the vegetables rather than frying them.</li>
+                    <li>Use skinless chicken to reduce saturated fat.</li>
+                    <li>Use less rice and add more cauliflower and eggplant.</li>
+                    <li>Choose low-sodium broth.</li>
+                </ul>
+
+            </section>
+
+            <section class="health-box plate-box">
+
+                <h3>Balanced Serving Guide</h3>
+
+                <p>
+                    Keep rice and chicken portions moderate and add a large
+                    serving of salad or vegetables.
+                </p>
+
+                <div class="plate-row">
+                    <div class="plate-item">½ plate vegetables</div>
+                    <div class="plate-item">¼ plate chicken</div>
+                    <div class="plate-item">¼ plate rice</div>
+                    <div class="plate-item">Water or unsweetened drink</div>
+                </div>
+
+            </section>
+
+        </div>
+
+    </article>
+
+    <!-- SHAWARMA -->
+
+    <article class="recipe" id="shawarma">
+
+        <div class="recipe-hero">
+
+            <div class="recipe-image-wrap">
+                <img
+                    src="images/shawarma.jpg"
+                    alt="Chicken shawarma served with vegetables and whole-wheat pita"
+                >
+            </div>
+
+            <div class="recipe-summary">
+
+                <span class="country-label">
+                    The Levant
+                </span>
+
+                <h2>Shawarma</h2>
+
+                <p class="recipe-description">
+                    Shawarma is a seasoned meat dish associated with the
+                    Levant, including Palestine, Lebanon, Syria and Jordan.
+                    It can be served in pita or as a balanced platter.
+                </p>
+
+                <div class="recipe-facts">
+                    <span class="fact">Serves 4</span>
+                    <span class="fact">Preparation: 20 minutes</span>
+                    <span class="fact">Cooking: 25 minutes</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="recipe-details">
+
+            <section class="details-column">
+
+                <h3>Ingredients</h3>
+
+                <ul class="ingredients">
+                    <li>1½ pounds skinless chicken breast or thighs</li>
+                    <li>2 tablespoons olive oil</li>
+                    <li>Juice of 1 lemon</li>
+                    <li>3 garlic cloves, minced</li>
+                    <li>1 teaspoon cumin</li>
+                    <li>1 teaspoon paprika</li>
+                    <li>½ teaspoon turmeric</li>
+                    <li>½ teaspoon coriander</li>
+                    <li>¼ teaspoon cinnamon</li>
+                    <li>Whole-wheat pita</li>
+                    <li>Lettuce, cucumber and tomato</li>
+                    <li>Plain Greek yogurt</li>
+                </ul>
+
+            </section>
+
+            <section class="details-column">
+
+                <h3>Step-by-Step Instructions</h3>
+
+                <ol class="steps">
+                    <li>
+                        Slice the chicken into thin strips.
+                    </li>
+
+                    <li>
+                        Combine olive oil, lemon juice, garlic, cumin, paprika,
+                        turmeric, coriander and cinnamon.
+                    </li>
+
+                    <li>
+                        Coat the chicken in the marinade and refrigerate for at
+                        least 30 minutes.
+                    </li>
+
+                    <li>
+                        Heat a skillet or grill pan over medium-high heat.
+                    </li>
+
+                    <li>
+                        Cook the chicken for approximately 8 to 10 minutes,
+                        stirring until fully cooked and browned.
+                    </li>
+
+                    <li>
+                        Mix plain Greek yogurt with lemon juice and a small
+                        amount of garlic to make a lighter sauce.
+                    </li>
+
+                    <li>
+                        Serve the chicken in a small whole-wheat pita or on a
+                        plate with lettuce, tomato and cucumber.
+                    </li>
+                </ol>
+
+            </section>
+
+        </div>
+
+        <div class="health-section">
+
+            <section class="health-box">
+
+                <h3>Healthier Alterations</h3>
+
+                <ul>
+                    <li>Use grilled skinless chicken instead of fatty meat.</li>
+                    <li>Choose a small whole-wheat pita.</li>
+                    <li>Replace heavy garlic mayonnaise with Greek yogurt.</li>
+                    <li>Add plenty of fresh vegetables.</li>
+                </ul>
+
+            </section>
+
+            <section class="health-box plate-box">
+
+                <h3>Balanced Serving Guide</h3>
+
+                <div class="plate-row">
+                    <div class="plate-item">½ plate salad</div>
+                    <div class="plate-item">¼ plate chicken</div>
+                    <div class="plate-item">¼ plate pita or rice</div>
+                    <div class="plate-item">Light yogurt sauce</div>
+                </div>
+
+            </section>
+
+        </div>
+
+    </article>
+
+    <!-- MANSAF -->
+
+    <article class="recipe" id="mansaf">
+
+        <div class="recipe-hero">
+
+            <div class="recipe-image-wrap">
+                <img
+                    src="images/mansaf.jpg"
+                    alt="Jordanian mansaf with lamb, rice and yogurt sauce"
+                >
+            </div>
+
+            <div class="recipe-summary">
+
+                <span class="country-label">
+                    Jordan
+                </span>
+
+                <h2>Mansaf</h2>
+
+                <p class="recipe-description">
+                    Mansaf is a traditional Jordanian dish made with lamb,
+                    rice, flatbread and jameed, a fermented yogurt sauce.
+                </p>
+
+                <div class="recipe-facts">
+                    <span class="fact">Serves 6</span>
+                    <span class="fact">Preparation: 25 minutes</span>
+                    <span class="fact">Cooking: 90 minutes</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="recipe-details">
+
+            <section class="details-column">
+
+                <h3>Ingredients</h3>
+
+                <ul class="ingredients">
+                    <li>2 pounds lean lamb, trimmed</li>
+                    <li>2 cups basmati rice</li>
+                    <li>1 onion, quartered</li>
+                    <li>3 cups diluted jameed sauce</li>
+                    <li>1 bay leaf</li>
+                    <li>½ teaspoon cardamom</li>
+                    <li>½ teaspoon turmeric</li>
+                    <li>1 piece whole-wheat flatbread</li>
+                    <li>2 tablespoons toasted almonds</li>
+                    <li>Chopped parsley</li>
+                    <li>Water as needed</li>
+                </ul>
+
+            </section>
+
+            <section class="details-column">
+
+                <h3>Step-by-Step Instructions</h3>
+
+                <ol class="steps">
+                    <li>
+                        Trim visible fat from the lamb and cut it into serving
+                        pieces.
+                    </li>
+
+                    <li>
+                        Place the lamb, onion, bay leaf and cardamom in a pot.
+                        Cover with water.
+                    </li>
+
+                    <li>
+                        Simmer for approximately 60 minutes or until the lamb
+                        becomes tender.
+                    </li>
+
+                    <li>
+                        Prepare the jameed according to its package directions
+                        and dilute it to reduce thickness and saltiness.
+                    </li>
+
+                    <li>
+                        Slowly add the jameed to the lamb while stirring.
+                    </li>
+
+                    <li>
+                        Simmer gently for 15 to 20 minutes without allowing the
+                        sauce to separate.
+                    </li>
+
+                    <li>
+                        Cook the rice separately with turmeric.
+                    </li>
+
+                    <li>
+                        Place a modest amount of flatbread on a platter, add the
+                        rice and lamb, and spoon some sauce over the top.
+                    </li>
+
+                    <li>
+                        Garnish with parsley and a small amount of almonds.
+                    </li>
+                </ol>
+
+            </section>
+
+        </div>
+
+        <div class="health-section">
+
+            <section class="health-box">
+
+                <h3>Healthier Alterations</h3>
+
+                <ul>
+                    <li>Choose lean lamb and remove visible fat.</li>
+                    <li>Use smaller amounts of rice and flatbread.</li>
+                    <li>Dilute the jameed sauce to reduce sodium.</li>
+                    <li>Serve with salad or roasted vegetables.</li>
+                </ul>
+
+            </section>
+
+            <section class="health-box plate-box">
+
+                <h3>Balanced Serving Guide</h3>
+
+                <div class="plate-row">
+                    <div class="plate-item">½ plate vegetables</div>
+                    <div class="plate-item">¼ plate lean lamb</div>
+                    <div class="plate-item">¼ plate rice and bread</div>
+                    <div class="plate-item">Small amount of jameed</div>
+                </div>
+
+            </section>
+
+        </div>
+
+    </article>
+
+    <!-- MANDI -->
+
+    <article class="recipe" id="mandi">
+
+        <div class="recipe-hero">
+
+            <div class="recipe-image-wrap">
+                <img
+                    src="images/mandi.jpg"
+                    alt="Yemeni chicken mandi with spiced rice"
+                >
+            </div>
+
+            <div class="recipe-summary">
+
+                <span class="country-label">
+                    Yemen
+                </span>
+
+                <h2>Mandi</h2>
+
+                <p class="recipe-description">
+                    Mandi is a Yemeni dish of spiced rice and slowly cooked
+                    meat, known for its fragrant seasoning and smoky flavor.
+                </p>
+
+                <div class="recipe-facts">
+                    <span class="fact">Serves 6</span>
+                    <span class="fact">Preparation: 25 minutes</span>
+                    <span class="fact">Cooking: 70 minutes</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="recipe-details">
+
+            <section class="details-column">
+
+                <h3>Ingredients</h3>
+
+                <ul class="ingredients">
+                    <li>1 whole skinless chicken, cut into pieces</li>
+                    <li>2 cups basmati rice</li>
+                    <li>1 onion, chopped</li>
+                    <li>2 tomatoes, chopped</li>
+                    <li>3 cups low-sodium chicken broth</li>
+                    <li>1 teaspoon cumin</li>
+                    <li>1 teaspoon coriander</li>
+                    <li>½ teaspoon turmeric</li>
+                    <li>½ teaspoon cinnamon</li>
+                    <li>4 cardamom pods</li>
+                    <li>2 tablespoons olive oil</li>
+                    <li>Salt and pepper to taste</li>
+                </ul>
+
+            </section>
+
+            <section class="details-column">
+
+                <h3>Step-by-Step Instructions</h3>
+
+                <ol class="steps">
+                    <li>
+                        Heat the oven to 400°F.
+                    </li>
+
+                    <li>
+                        Season the chicken with cumin, coriander, turmeric,
+                        cinnamon, salt and pepper.
+                    </li>
+
+                    <li>
+                        Bake the chicken for 40 to 50 minutes until fully cooked
+                        and browned.
+                    </li>
+
+                    <li>
+                        Heat olive oil in a large pot and cook the onion until
+                        softened.
+                    </li>
+
+                    <li>
+                        Add the tomato, cardamom and remaining spices.
+                    </li>
+
+                    <li>
+                        Stir in the rinsed rice and low-sodium broth.
+                    </li>
+
+                    <li>
+                        Cover and cook over low heat for approximately
+                        20 minutes.
+                    </li>
+
+                    <li>
+                        Let the rice rest for 10 minutes and fluff it with a
+                        fork.
+                    </li>
+
+                    <li>
+                        Place the chicken over the rice and serve with salad,
+                        cucumber or tomato salsa.
+                    </li>
+                </ol>
+
+            </section>
+
+        </div>
+
+        <div class="health-section">
+
+            <section class="health-box">
+
+                <h3>Healthier Alterations</h3>
+
+                <ul>
+                    <li>Remove the chicken skin.</li>
+                    <li>Bake the chicken rather than adding excess oil.</li>
+                    <li>Use less rice and serve more vegetables.</li>
+                    <li>Use low-sodium broth.</li>
+                </ul>
+
+            </section>
+
+            <section class="health-box plate-box">
+
+                <h3>Balanced Serving Guide</h3>
+
+                <div class="plate-row">
+                    <div class="plate-item">½ plate vegetables</div>
+                    <div class="plate-item">¼ plate chicken</div>
+                    <div class="plate-item">¼ plate mandi rice</div>
+                    <div class="plate-item">No sugary beverage needed</div>
+                </div>
+
+            </section>
+
+        </div>
+
+    </article>
+
+    <!-- KNAFEH -->
+
+    <article class="recipe" id="knafeh">
+
+        <div class="recipe-hero">
+
+            <div class="recipe-image-wrap">
+                <img
+                    src="images/knafeh.jpg"
+                    alt="Palestinian knafeh dessert topped with pistachios"
+                >
+            </div>
+
+            <div class="recipe-summary">
+
+                <span class="country-label">
+                    Palestine
+                </span>
+
+                <h2>Knafeh</h2>
+
+                <p class="recipe-description">
+                    Knafeh is a Palestinian dessert strongly associated with
+                    Nablus. It is traditionally made with cheese, pastry,
+                    butter or ghee and sweet syrup.
+                </p>
+
+                <div class="recipe-facts">
+                    <span class="fact">Makes 12 small servings</span>
+                    <span class="fact">Preparation: 20 minutes</span>
+                    <span class="fact">Cooking: 30 minutes</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="recipe-details">
+
+            <section class="details-column">
+
+                <h3>Ingredients</h3>
+
+                <ul class="ingredients">
+                    <li>8 ounces shredded kataifi pastry</li>
+                    <li>2 tablespoons melted butter or ghee</li>
+                    <li>8 ounces low-moisture mozzarella</li>
+                    <li>4 ounces ricotta cheese</li>
+                    <li>¼ cup chopped pistachios</li>
+                    <li>½ cup water</li>
+                    <li>⅓ cup sugar</li>
+                    <li>1 teaspoon lemon juice</li>
+                    <li>1 teaspoon orange blossom water</li>
+                </ul>
+
+            </section>
+
+            <section class="details-column">
+
+                <h3>Step-by-Step Instructions</h3>
+
+                <ol class="steps">
+                    <li>
+                        Heat the oven to 375°F.
+                    </li>
+
+                    <li>
+                        Separate the kataifi strands and mix them with two
+                        tablespoons of melted butter or ghee.
+                    </li>
+
+                    <li>
+                        Press half of the pastry into a lightly greased baking
+                        dish.
+                    </li>
+
+                    <li>
+                        Mix the mozzarella and ricotta and spread the mixture
+                        evenly over the pastry.
+                    </li>
+
+                    <li>
+                        Cover the cheese with the remaining pastry.
+                    </li>
+
+                    <li>
+                        Bake for approximately 25 to 30 minutes until golden.
+                    </li>
+
+                    <li>
+                        To make the syrup, simmer water, sugar and lemon juice
+                        for approximately 8 minutes.
+                    </li>
+
+                    <li>
+                        Remove the syrup from the heat and add orange blossom
+                        water.
+                    </li>
+
+                    <li>
+                        Drizzle a small amount of syrup over the warm knafeh
+                        rather than soaking it.
+                    </li>
+
+                    <li>
+                        Garnish with pistachios and cut into 12 small pieces.
+                    </li>
+                </ol>
+
+            </section>
+
+        </div>
+
+        <div class="health-section">
+
+            <section class="health-box">
+
+                <h3>Healthier Alterations</h3>
+
+                <ul>
+                    <li>Use less butter or ghee.</li>
+                    <li>Reduce the amount of syrup.</li>
+                    <li>Cut the dessert into small individual servings.</li>
+                    <li>Pair it with fresh fruit instead of a second piece.</li>
+                </ul>
+
+            </section>
+
+            <section class="health-box plate-box">
+
+                <h3>Proportional Serving Guide</h3>
+
+                <p>
+                    Knafeh is still a dessert. The goal is not to make it an
+                    everyday health food, but to enjoy a smaller portion.
+                </p>
+
+                <div class="plate-row">
+                    <div class="plate-item">1 small piece</div>
+                    <div class="plate-item">Serve after a balanced meal</div>
+                    <div class="plate-item">Add fresh fruit</div>
+                    <div class="plate-item">Avoid sweetened drinks</div>
+                </div>
+
+            </section>
+
+        </div>
+
+    </article>
+
+</main>
+
+<footer>
+    <strong>Healthy Arab Cookbook</strong>
+    <p>Created by Meriam Alamarie</p>
+</footer>
+
+</body>
+</html>
