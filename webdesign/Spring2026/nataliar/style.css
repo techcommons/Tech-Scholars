@@ -1,0 +1,80 @@
+ul{
+    
+    list-style-type:none;
+    margin: 0;
+    padding:0;
+    background-color: #333333;
+    display:flex;
+}
+
+ul li a{
+    display:block;
+    color:white;
+    padding:14px 16px;
+    text-decoration:none;}
+
+h1{
+  text-align: center; }
+  
+h2{  text-align: center;
+}
+
+
+h3{
+    text-align:center;
+}
+
+body{
+    background-color:#F3F2EE;
+}
+
+
+img{
+  width: 600px;
+  margin: auto;
+  border: 3px solid black;
+    border-radius: 30px;
+}
+
+.container{
+  display: flex;            /* Positions items in a row by default */
+  justify-content: center;  /* Centers items horizontally on the main axis */
+     /* Centers items vertically on the cross axis */
+  gap: 20px;              /* Adds 20px space between items */
+}
+
+#img2 { width: 100%;
+  height: 500px; /* Set your desired strip height */
+  object-fit: cover; /* Crops the image to fill the area */
+  object-position: center; /* Adjusts which part of the image is visible */
+  border-radius:30px;
+}
+
+.text-content { border: 3px solid black; /* Width, style, and color */
+  padding: 10px;           /* Space inside the box */
+  margin: 10px;
+  border-radius:30px;
+  background-color:#E5E4E2;
+}
+
+.Content{ border: 3px solid black; /* Width, style, and color */
+  padding: 10px;           /* Space inside the box */
+  margin: 10px;
+  border-radius:30px;
+  background-color:#E5E4E2;
+}
+ 
+.Definition
+{ border: 3px solid black; /* Width, style, and color */
+  padding: 10px;           /* Space inside the box */
+  margin: 10px;
+  border-radius:30px;
+  background-color:#E5E4E2;
+}
+ 
+.sources{ border: 3px solid black; /* Width, style, and color */
+  padding: 10px;           /* Space inside the box */
+  margin: 10px;
+  border-radius:30px;
+  background-color:#E5E4E2;
+}
