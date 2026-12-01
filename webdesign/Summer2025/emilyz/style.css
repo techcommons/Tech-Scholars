@@ -1,0 +1,170 @@
+/*
+selector {
+  property: value; 
+  }
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@100..900&family=Henny+Penny&display=swap');
+h1{
+    font-family: "Henny Penny", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    color:#B2D8CE;
+    background-color:#648DB3;
+    text-align:center;
+    font-size:50px;
+}
+
+
+body{
+    background-color:#52357B;
+}
+
+.navbar ul li{
+    display: inline-block;
+    background-color: #B2D8CE;
+    margin: 2px;
+    border-radius: 20%;
+    padding: 20px;
+    border: 5px solid #5459AC;
+    list-style-type: none;
+    font-size:20px;
+}
+.navbar{
+    text-align:center;
+}
+
+h2{
+    color:#B2D8CE;
+     font-family: "Grenze Gotisch", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+  text-align:center;
+  font-size:40px;
+}
+
+p1,p2,p4{
+    color:#B2D8CE;
+     font-family: "Grenze Gotisch", serif;
+  font-optical-sizing: initial;
+  font-weight: <weight>;
+  font-style: normal;
+  text-align:center;
+}
+
+p1,p2 {
+    display: inline-block;
+    background-color: #648DB3;
+    margin: 0px;
+    border-radius: 0%;
+    padding: 5px;
+    border: 3px solid #5459AC;
+    list-style-type: none;
+    text-align:center;
+    font-size:25px;
+      color:#B2D8CE;
+     font-family: "Grenze Gotisch", serif;
+  font-optical-sizing: initial;
+  font-weight: <weight>;
+  font-style: normal;
+  text-align:center;
+}
+
+p6 {
+    display: inline-block;
+    background-color: #648DB3;
+    margin: 0px;
+    border-radius: 0%;
+    padding: 5px;
+    border: 3px solid #5459AC;
+    list-style-type: none;
+    text-align:center;
+    font-size:30px;
+      color:#B2D8CE;
+     font-family: "Grenze Gotisch", serif;
+    font-optical-sizing: initial;
+    font-weight: <weight>;
+    font-style: normal;
+    text-align:center;
+    width:45%;
+    float:right;
+}
+
+p4 {
+    display: inline-block;
+    background-color: #648DB3;
+    margin: 0px;
+    border-radius: 0%;
+    padding: 5px;
+    border: 3px solid #5459AC;
+    list-style-type: none;
+    text-align:center;
+    font-size:30px;
+      color:#B2D8CE;
+     font-family: "Grenze Gotisch", serif;
+  font-optical-sizing: initial;
+  font-weight: <weight>;
+  font-style: normal;
+  text-align:center;
+}
+
+p {
+    display: inline-block;
+    background-color: #648DB3;
+    margin: 0px;
+    border-radius: 0%;
+    padding: 5px;
+    border: 3px solid #5459AC;
+    list-style-type: none;
+    text-align:center;
+    font-size:20px;
+      color:#B2D8CE;
+     font-family: "Grenze Gotisch", serif;
+  font-optical-sizing: initial;
+  font-weight: <weight>;
+  font-style: normal;
+  text-align:center;
+ 
+}
+
+.rebbecca img{
+    width:50px;
+    height:30px;
+}
+
+
+.Sarah img{
+    display: flex;
+    align-items: flex-start;
+    width: 580px;
+
+}
+
+p3 {
+    display: inline-block;
+    background-color: #648DB3;
+    margin: 0px;
+    border-radius: 0%;
+    padding: 5px;
+    border: 3px solid #5459AC;
+    list-style-type: none;
+    text-align:center;
+    font-size:30px;
+      color:#B2D8CE;
+     font-family: "Grenze Gotisch", serif;
+    font-optical-sizing: initial;
+    font-weight: <weight>;
+    font-style: normal;
+    text-align:center;
+    width:50%;
+    float:right;
+}
+
+
+p2, p3{
+    width:50%;
+    height:435px;
+    font-size: 27px;
+}
