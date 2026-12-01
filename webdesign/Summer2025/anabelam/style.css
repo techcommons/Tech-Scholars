@@ -1,0 +1,98 @@
+/*
+selector {
+  property: value; 
+  }
+*/
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+
+body{ 
+    font-family: "Cormorant Garamond", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+ul li{
+    display:inline-block;
+    background-color:#155084;
+    margin:10px;
+    padding:15px;
+    padding-right:175px;
+    padding-left:175px;
+}
+
+ul a{
+    color:white;
+}
+
+h1{
+    text-align:center;
+}
+
+ul{
+    text-align:center;
+}
+
+
+body{
+    background-color:#faf0e6;
+}
+
+h1{
+    border-style:solid;
+    border-width:2px;
+    border-color:#155084;
+    margin:10px;
+    padding:15px;
+}
+
+.P1{
+    margin-right:75px;
+    margin-left:75px;
+}
+
+.P2{
+     margin-right:75px;
+    margin-left:75px;
+}
+
+.P3{
+    margin-right:75px;
+    margin-left:75px;
+}
+
+.P4{
+    float:right;
+    margin-right:75px;
+    margin-left:590px;
+}
+
+
+
+ul{
+    font-size:24px;
+}
+
+.Image1{
+    margin-right:475px;
+    margin-left:475px;
+}
+
+.Image2 img{
+    float:left;
+    position: relative;
+  top: -400px;
+  right:-10px;
+    width:550px;
+}
+
+.P{
+    margin-right:75px;
+    margin-left:75px;
+}
+
+.Cap{
+    position: relative;
+    right: 400px;
+    bottom:40px;
+}
