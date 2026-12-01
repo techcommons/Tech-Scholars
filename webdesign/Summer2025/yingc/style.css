@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&display=swap');
+.navbar ul li{
+    display: inline-block;
+    margin-left:100px;
+    margin-right:100px;
+    margin-top:20px;
+    margin-bottom:20px;
+    list-style-type:none;
+    font-family:verdana;
+    background-color:grey;
+    padding:10px;
+    border-radius:5%;
+}
+
+h1{
+    font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+ 
+}
+
+h1 info{
+    background-color:grey;
+}
+
+body{
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/d/d2/Chien-shiung_Wu_%281912-1997%29_C.jpg");
+    background-size: 100%;
+    color:white;
+    
+}
+a{
+  color:white;  
+}
+
+p{
+   font-family: "Noto Sans", sans-serif;
+   font-size: 150%;
+  font-style: normal;
+    margin-right: 600px;
+    margin-left: 10px;
+    background-color:grey;
+    border-radius:2%;
+}
+#info h1{
+    background-color:grey;
+}
+
+#sources p{
+    margin-right: 600px;
+    margin-left: 10px;
+    
+}
+#info img{
+    margin-left:100px;
+    width:500px;
+    height:400px;
+    float:right;
+}
+h4{
+    margin-left:900px;
+    background-color:grey;
+}
+#index h1{
+    background-color:grey;
+    padding: 2px;
+    border-radius:2%;
+}
+h2{
+    color:white;
+    text-shadow:2px 2px black;
+}
