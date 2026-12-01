@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width" />
+  <title>About Mary Ellen Pleasant</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400;700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    .timeline {
+      margin: 40px auto;
+      max-width: 800px;
+      font-family: 'Comfortaa', sans-serif;
+    }
+
+    .timeline h2 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+.timeline-item {
+  margin: 10px 0;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  background: #CACC90;  /* entire box background light green */
+  color: #000;          /* text color black for readability */
+}
+
+.timeline-header {
+  cursor: pointer;
+  padding: 12px 20px;
+  font-weight: 700;
+  background: transparent; /* no separate bg, use parent's bg */
+  color: #000;
+  transition: background 0.3s;
+}
+
+.timeline-header.active {
+  background: #8BA6A9; /* a darker green for active/open */
+  color: #fff;         /* white text when open */
+}
+
+.timeline-content {
+  padding: 0 20px 10px 20px;
+  display: none;
+  background: transparent; /* no separate bg */
+  color: #000;
+}
+
+
+    .timeline-header:hover {
+      filter: brightness(90%);
+    }
+  </style>
+</head>
+<body>
+  <div class="navbar">
+    <div class="brand">Mary Ellen Pleasant</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="info.html">Information</a>
+      <a href="sources.html">Citations</a>
+    </div>
+  </div>
+
+  <h1>About Mary Ellen Pleasant</h1>
+
+  <p>
+    Mary Ellen Pleasant built a remarkable life defined by courage, intelligence,
+    and generosity. Born around 1814, she escaped slavery and eventually settled
+    in <a href="https://en.wikipedia.org/wiki/San_Francisco_in_the_Gold_Rush" target="_blank">San Francisco during the Gold Rush</a>.
+    There, she became a brilliant business strategist —
+    investing in laundries, boarding houses, and restaurants.
+  </p>
+
+  <p>
+    Pleasant used her wealth as a force for justice. She quietly supported the abolitionist
+    <a href="https://en.wikipedia.org/wiki/John_Brown_(abolitionist)" target="_blank">John Brown</a> and funded lawsuits challenging segregation on
+    <a href="https://californiahistoricalsociety.blogspot.com/2013/07/mary-ellen-pleasant-and-desegregation.html" target="_blank">San Francisco's streetcars</a> — years before formal civil rights laws existed.
+    Her courage earned her the title
+    <a href="https://www.blackpast.org/african-american-history/pleasant-mary-ellen-1814-1904/" target="_blank">"Mother of Civil Rights in California"</a>.
+    Even though history often overlooked her story, Mary Ellen Pleasant's legacy remains powerful today.
+    She showed how business success can be used to uplift a whole community and challenge injustice.
+  </p>
+
+  <div class="image-row">
+    <figure class="side-image">
+      <img 
+        src="https://images.squarespace-cdn.com/content/v1/5a0defb68fd4d2cb5cf1e350/1549240177383-J18OACP2DY03WM734Q30/00overlooked-blh-slide-N03G-superJumbo.jpg" 
+        alt="Mary Ellen Pleasant Historical Documents" 
+        width="300" 
+        height="200"
+      />
+      <figcaption>
+        Historical documents related to Mary Ellen Pleasant's life and work.
+      </figcaption>
+      <p>
+        These records help tell the story of Pleasant's legacy as an entrepreneur, abolitionist, and civil rights activist.
+        Source:
+        <a href="https://www.nationalwomenshistoricalsociety.org/blog/2019/2/3/mary-ellen-pleasant" target="_blank">National Women's Historical Society article</a>.
+      </p>
+    </figure>
+
+    <figure class="side-image">
+      <a href="https://ibw21.org/wp-content/uploads/2025/02/Mary-Ellen-Pleasant-1600x1600-1.jpg" target="_blank">
+        <img 
+          src="https://ibw21.org/wp-content/uploads/2025/02/Mary-Ellen-Pleasant-1600x1600-1.jpg" 
+          alt="Portrait of Mary Ellen Pleasant" 
+          width="300" 
+          height="300"
+        />
+      </a>
+      <figcaption>
+        Portrait of Mary Ellen Pleasant
+      </figcaption>
+      <p>
+        Mary Ellen Pleasant was an abolitionist and businesswoman who rose from slavery to become a powerful advocate for civil rights and the first Black self-made millionaire in California.
+        Source:
+        <a href="https://ibw21.org/editors-choice/the-undertold-story-of-mary-ellen-pleasants-haitian-heritage/" target="_blank">IBW21 Article</a>.
+      </p>
+    </figure>
+  </div>
+
+  <div class="timeline">
+    <h2>Timeline of Mary Ellen Pleasant's Life</h2>
+
+    <div class="timeline-item">
+      <div class="timeline-header">1814: Birth</div>
+      <div class="timeline-content">
+        Born on August 19, 1814 in Philadelphia to a native Kanaka father and African American mother.
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-header">1849: Arrival in San Francisco</div>
+      <div class="timeline-content">
+        Arrived in San Francisco during the Gold Rush and began building her business empire.
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-header">1858: Support for John Brown</div>
+      <div class="timeline-content">
+        Secretly helped fund abolitionist John Brown's efforts against slavery.
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-header">1866: Civil Rights Lawsuit</div>
+      <div class="timeline-content">
+        Funded lawsuits challenging segregation on San Francisco's streetcars, years before the national civil rights movement.
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="timeline-header">1904: Death</div>
+      <div class="timeline-content">
+        Passed away in San Francisco; her tombstone reads "She was a friend of John Brown."
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const headers = document.querySelectorAll('.timeline-header');
+    headers.forEach(header => {
+      header.addEventListener('click', () => {
+        const content = header.nextElementSibling;
+        const isActive = header.classList.contains('active');
+
+        // Close all others
+        document.querySelectorAll('.timeline-header').forEach(h => h.classList.remove('active'));
+        document.querySelectorAll('.timeline-content').forEach(c => c.style.display = 'none');
+
+        if (!isActive) {
+          header.classList.add('active');
+          content.style.display = 'block';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
