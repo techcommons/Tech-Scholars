@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+ <head>
+   <meta charset="utf-8">
+   <meta name="viewport" content="width=device-width">
+   <title>YOUR TITLE</title>
+   <link href="style.css" rel="stylesheet" type="text/css" />
+ </head>
+ <body>
+    <div class = "navbaryay">
+    <ul>
+  <li><a href="info.html">Info</a></li>
+  <li><a href="timeline.html">Timeline</a></li>
+  <li><a href="sources.html">Sources</a></li>
+  <li><a href="photos.html">Photos</a></li>
+    </ul>
+    
+    </div>
+    
+    <!--ADD YOUR HOMEPAGE CONTENT HERE IN THE BODY SECTION-->
+    <div class ="hero">
+        <div class = "hero-text">
+            <h1> Kala Bagai, Indian Women, and the Indian Immigrant Community during 20th Century America </h1>
+            <p> Unconvering untold stories, one at a time. </p>
+            <br>
+            <a href = "#intro" class = "hero-button"> Learn More </a>
+        </div>
+    </div>
+    
+    <div class = "main-container">
+        <div class = "main-content">
+            <section id = "intro">
+                <h2> Guiding Question</h2>
+                <p> What impact did Indian women immigrating to America in the 1900s have 
+                    on the country? On them? On industrial, economic, and geopolitical patterns
+                    and phenomena? 
+                </p>
+            </section>
+            
+            <section>
+                <h2> Historical Context </h2>
+                <p> American history often seems as if it has no space for 
+                the stories of Indian women. In the 21st century - an era where historians
+                have finally begun work to uncover the untold stories of American
+                history, Indian women and girls still do not see themselves in 
+                textbooks and museums. This digital exhibit is there to tell that story- and we start with the 1900s and one singular woman 
+                named Kala Bagai, who in time would be known as Mother India. 
+                </p>
+            </section>
+        
+        
+        
+    <section class = "slideshow">
+    <img src="https://i0.wp.com/newspack-berkeleyside-cityside.s3.amazonaws.com/wp-content/uploads/2020/03/Kala-Bagai-e1583974549642.jpg?resize=780%2C410&ssl=1" alt="Description">
+    <img src = "https://s3.eu-west-1.amazonaws.com/microform.boaweb/uploads/production/attachments/EF1ACV3oVgT9aNE5uTd54sCBatSzl1sJY9HpHYe7.jpg">
+    <img src = "https://www.saadigitalarchive.org/sites/default/files/static/news/2014-07/truman.jpg">
+     </section>
+     
+     <section id= "immigration-today">
+         <h2> South Asian Immigration <i> Today </i></h2>
+         <iframe width="560" height="315" src="https://www.youtube.com/embed/YJFSaMNTjmA" title="South Asians in America: Redefining the American Dream" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+     </section>
+     
+     
+     
+     </div>
+        
+    <aside class = "sidebar">
+        
+        <div class = "widget">
+            <h3> Related Topics </h3>
+            <p> Women's immigration, South Asian activism, exclusion laws,
+            Gender, Cultural Norms, Indian discrimination, 
+            the Luce-Celler Act, the Immigration Act of 1924 (the
+            Johnson Reed Act), United States vs. Bhagat Singh
+            </p>
+            
+            <br> <br>
+            <h3> Purpose of this Digital Exhibit</h3>
+            <p> This website exists to reclaim and amplify 
+            the voices of Indian women whose 
+            histories have long been excluded from 
+            mainstream American narratives. <br><br>Even today,
+            these same Indian women, many of whom
+            are high ranking executives in tech or IT,
+            or PhD holders, or doctors and lawyers
+            and politicians - are ignored in the
+            larger context of American history.
+            I hope this digital exhibit helps you question-
+            when was the last time you saw these stories
+            in history textbooks? When was the last time you
+            saw an Indian woman in your syllabus?
+            <br><br>
+            By tracing these incredible women's journeys—beginning with the early 1900s 
+            and the life of Kala Bagai—we aim to highlight
+            how their presence shaped 
+            cultural, economic, and political 
+            landscapes. <br><br> They were a fundamental part of 
+            building this country, and although they may still
+            be small in number, we must refuse to write
+            them out of history any longer.
+            Our intent is to educate, inspire, and 
+            speak for those whose voices have been supressed.
+            <br><br> Through these stories, we hope you gain a larger
+            understanding of the struggles, pains, and 
+            adversities of the Indian population as a whole. </p>
+        </div>
+    </aside>
+</div>
+
+    <script>
+        let slides = document. querySelectorAll('.slideshow img');
+        let index = 0
+        setInterval(() => {
+            slides[index].classList.remove('active');
+            index = (index + 1) % slides.length;
+            slides[index]. classList.add('active');
+        }, 3000);
+    </script>
+ 
+ 
+ 
+ </body>
+</html>
