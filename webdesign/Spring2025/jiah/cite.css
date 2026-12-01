@@ -1,0 +1,62 @@
+body {
+    background-image: url('https://media.nga.gov/iiif/da9ff160-755f-4f9a-a78c-75727ce61a3b/full/!740,560/0/default.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    font-family: times;
+}
+
+.citations {
+    margin: auto;
+    background-color: #92C3A5;
+    width: 80%;
+}
+
+.citations h1 {
+    color: #1F5359;
+    font-size: 40px;
+}
+
+.citations ul {
+    list-style-type: upper-roman;
+    font-size: 20px;
+    color: #1F5359;
+}
+
+.citations li{
+   padding: 10px;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    background-color: #F3F6EB;
+    border-bottom: 4px solid #1F5359;
+    color: #1F5359;
+    text-align: center;
+}
+
+.navbar h1 {
+    font-size: 50px;
+    padding: 10px;
+    padding-top: 20px;
+}
+
+.navbar p {
+    display: flex;
+    justify-content: space-evenly;
+    font-size: 20px;
+    color: black;
+}
+
+.navbar a {
+    text-align: center;
+    padding: 10px;
+    text-decoration: none;
+    font-size: 30px;
+    color: #568366;
+}
+
+.navbar a:hover {
+    background-color: #FFCE55;
+}
