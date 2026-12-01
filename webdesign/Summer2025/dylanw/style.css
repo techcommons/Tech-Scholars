@@ -1,0 +1,204 @@
+/*
+selector {
+  property: value; 
+  }
+*/
+body {
+  background-image: url("https://i.postimg.cc/Y0CBwMVF/paper-background.png");
+}
+
+li {
+  display: inline;
+}
+
+li {
+  float: left;
+}
+
+h1{
+    margin-bottom:0.2em;
+}
+h2{
+    margin-top:0;
+}
+a {
+  display: block;
+  padding: 8px;
+  background-color: #dddddd;
+}
+.center {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+li {
+  float: left;
+}
+
+a {
+  display: block;
+  padding: 8px;
+  background-color: #9e3229;
+}
+
+ul {
+  background-color: #9e3229;
+}
+
+.banner {
+    width:1250px;
+    margin:10px;
+    display: block;
+    margin: auto;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #333;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: #333;
+}
+
+ul{
+  font-family: "Cardo", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+h1{
+  font-family: "Cardo", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size:50px;
+  color: #45533a;
+  padding:10px;
+}
+
+h2{
+  font-family: "Cardo", serif;
+  font-weight: 300;
+  font-style: normal;
+  font-size:30px;
+  color: #9e3229;
+}
+
+.intro{
+  font-family: "Cardo", serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size:25px;
+  color: #3D3D3D; 
+  margin-top: 10px;
+}
+    
+.picture{
+    float:left;
+  width: 600px;
+  margin-left: 40px;
+}
+
+h1{
+    text-align:center;
+}
+
+h2{
+    text-align:center;
+}
+
+.intro {
+  font-family: "Cardo", serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 25px;
+  color: #3D3D3D; 
+
+  width: 600px;           /* Match image width */
+  height: auto;           /* Adjust as needed, or set fixed height like 400px */
+  margin-left: -10px;      /* Push to the left a little */
+  margin-top: 20px;       /* Push down */
+  float: left;            /* Align side-by-side with image */
+  text-align: left;       /* Align paragraph text left */
+}
+
+.write{
+  font-family: "Cardo", serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 25px;
+  color: #3D3D3D; 
+  margin-top:50px;
+  margin-right:100px;
+ 
+}
+.ticket{
+    margin-top: 30px;
+    width:50%;
+    float:left;
+    padding:10px;
+    margin-left:80px;
+   
+}
+
+.write2{
+  font-family: "Cardo", serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 25px;
+  color: #3D3D3D; 
+  margin-top:100px;
+  margin-right:800px;
+  margin-left:95px;
+}
+
+.ad{
+    margin-left:700px;
+    margin-top:-450px;
+}
+
+.afong{
+     margin-top: 30px;
+    width:50%;
+    float:left;
+    padding:10px;
+    margin-left:80px;
+}
+
+.write3{
+  font-family: "Cardo", serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 25px;
+  color: #3D3D3D; 
+  position: relative;
+  left:-125px;
+}
+
+ol{
+     font-family: "Cardo", serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 25px;
+  color: #3D3D3D; 
+}
+
+ol li {
+  margin-bottom: 25px; 
+}
