@@ -1,0 +1,79 @@
+/*
+selector {
+  property: value; 
+}
+*/
+@import url('https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,100..900;1,100..900&display=swap');
+
+h1 {
+    font-family: "Bitter", serif;
+}
+
+body {
+    background-color: #cae9d8;
+}
+
+img {
+    width: 90%;
+    border: 8px #ffcccb;
+    padding: 20px;
+    margin: 40px;
+}
+
+ul {
+    list-style-type: none;
+    border-radius: 25px;
+    margin: 20px;
+    padding: 20px;
+    overflow: hidden;
+    background-color: #ffcccb;
+    display: flex; 
+    justify-content: center; 
+}
+
+li {
+    float: none; 
+    margin: 0 10px; 
+}
+
+li a {
+    display: block;
+    color: #61210B;
+    text-align: center;
+    font-size: 30px;
+    padding: 14px 16px;
+    text-decoration: none; 
+}
+
+.tagline{
+    font-size:30px;
+}
+
+.colored-box{
+        background-color: #ffcccb;
+        text-align: center;
+        padding: 10px; 
+        border: 2px solid #ccc; 
+        border-radius: 5px; 
+}
+
+h1 {
+  text-align: center;
+}
+
+h1 {
+  text-shadow: 2px 2px 5px #ffcccb;
+}
+
+body { 
+  background: url("https://img.freepik.com/premium-photo/vintage-background-aesthetic_718828-6.jpg"); 
+}
+
+.colored-box {
+  background-color: #ffcccb;  /* Light pink background */
+  color: black;
+  padding: 20px;
+  border-radius: 10px;  /* Rounded corners */
+  text-align: center;   /* Center the text */
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.1);  /* Optional: add a shadow */
+}
