@@ -1,0 +1,58 @@
+/*
+selector {
+  property: value; 
+  }
+*/
+
+body{
+    background-color:white;
+    color:black;
+    text-align:center;
+    
+    
+}
+
+p em{
+    color:white;
+}
+p {
+    font-family: "Inconsolata", serif;
+    
+}
+img{
+    width:300px;
+    padding:10px;
+    margin: 30px;
+    border:20px solid black;
+    
+}
+
+.navbar, .bar {
+    background-color: black; 
+    text-align: center;
+    padding: 10px 0;
+    color:white;
+}
+.nav-item {
+    color: white;
+    font-family: serif;
+    font-size: 18px;
+    font-weight: normal;
+    text-decoration: none;
+    margin: 0 15px;
+    transition: font-weight 0.3s ease;
+}
+
+.nav-item:hover,
+.nav-item.active {
+    font-weight: bold;
+    
+}
+.caption{
+    font-family: "Playfair Display", serif;
+}
+
+li{
+    margin :50px;
+    font-family: "Inconsolata", serif;
+}
