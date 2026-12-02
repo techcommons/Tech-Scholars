@@ -1,0 +1,78 @@
+/*
+selector {
+  property: value; 
+  }
+*/
+body{
+    background-color:#b5cef5;
+    color:#213b63;
+    line-height:2;
+}
+img{
+    width:180;
+    padding:10px;
+    float:left;
+}
+.homeee{
+    border:20px;
+    padding:10px;
+}
+llll, photo{
+    border:10px;
+}
+ul{
+    background-color:#7facf0;
+    padding:30px;
+}
+li{
+    display:inline;
+    background-color:#5d8ed9;
+    margin:10px;
+    padding:20px;
+}
+.photo{
+    padding:20px;
+}
+.college{
+    width:190px;
+}
+.her{
+    width:300px;
+    padding:10px;
+}
+.t{
+    text-align:center;
+}
+.l{
+    text-align:center;
+}
+.medal{
+    width:200px;
+    border:10px;
+    padding-right:20px;
+}
+.g{
+    padding:10px left;
+    text-align:left;
+}
+.sc{
+    width:350px;
+}
+.cc{
+    width:275px;
+}
+.hh{
+    width:280px;
+}
+.jj{
+    text-align:center;
+}
+.SS{
+    text-align:center;
+}
+.head{
+    text-align:center;
+}
+.www{
+    text-align:center;
+}
