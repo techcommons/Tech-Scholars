@@ -1,0 +1,66 @@
+/*
+selector {
+    property: value;
+}
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Special+Gothic+Expanded+One&display=swap');
+h1{
+    font-family: "Special Gothic Expanded One", sans-serif;
+    font-size:50px;
+  font-weight: 400;
+  font-style: normal;
+  Text-align:center;
+}
+
+.navbar{
+    font-family: "Bungee Spice", sans-serif;
+    font-weight: 1000;
+    display: inline-block;
+    padding:1%;
+    background-color:#ffffff;
+    width:98%;
+    text-align:center;
+}
+
+
+img{
+    display:block;
+  width: 50%; 
+  margin-left:auto;
+  margin-right:auto;
+  border: 5px solid black;
+  padding: 3px;
+  postion:relative;
+  Left:250px;
+}
+
+p{
+    margin: 40px;
+    font-size:30px;
+}
+
+h3{
+    font-size:35px;
+    text-align:center;
+}
+
+h4{
+    font-size:35px;
+    text-align:center;
+}
+
+h5{
+    text-align:center;
+}
+
+
+h6{
+    font-family: "Bungee Spice", sans-serif;
+    font-weight: 50;
+    Text-align:center;
+}
+
+body{
+  background-image: url(https://media.istockphoto.com/id/959104114/vector/light-colored-beige-vintage-paper.jpg?s=612x612&w=0&k=20&c=JvE0rI9Htw-dwm6VlxW7UVbHtxKi_SnMEjpvXfwISa8=);
+}
