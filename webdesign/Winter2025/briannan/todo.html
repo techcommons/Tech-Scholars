@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .completed {
+      text-decoration: line-through;
+      color: gray;
+    }
+  </style>
+</head>
+<body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .completed {
+      text-decoration: line-through;
+      color: gray;
+    }
+  </style>
+</head>
+<body>
+  <div class="todo-container">
+    <h2 id="dateTitle"></h2>
+    <ul id="taskList"></ul>
+    <button id="addTask">Add Task</button>
+    <button id="goBack">Go Back</button
+  </div>
+
+  <script>
+    const urlParams = new URLSearchParams(window.location.search);
+    const day = urlParams.get("day");
+    document.getElementById("dateTitle").textContent = `May ${day} To-Do`;
+
+    document.getElementById("goBack").addEventListener("click", function() {
+      window.location.href = "index.html"; 
+    });
+
+    const addBtn = document.getElementById("addTask");
+    const taskList = document.getElementById("taskList");
+
+    addBtn.addEventListener("click", () => {
+      const task = prompt("Enter your task:");
+      if (task) {
+        const li = document.createElement("li");
+        li.textContent = task;
+        li.addEventListener("click", () => {
+          li.classList.toggle("completed");
+        });
+        taskList.appendChild(li);
+      }
+    });
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </script>
+</body>
+</html>
