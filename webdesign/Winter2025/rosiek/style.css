@@ -1,0 +1,79 @@
+/*
+selector {
+  property: value; 
+  }
+*/
+@import url('https://fonts.googleapis.com/css2?family=Delius+Swash+Caps&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Delius+Swash+Caps&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+}
+ul li{
+    list-style-type:none;
+    display:inline;
+     font-family: "Montserrat", serif;
+  font-weight: bold;
+
+
+}
+p{
+  font-family: "Urbanist", serif;
+  line-height:1.8;
+  font-size:20px
+}
+
+h1,h2,h3{ 
+    font-family: "Montserrat", serif;
+    
+}
+
+.SybilLudington{
+    float:left;
+    margin-right:50px;
+    margin-left:50px;
+    width:700px;
+
+}
+.Statue{
+    overflow:hidden;
+    margin-left:10px;
+    margin-right:50px;
+    width:40%;
+    
+}
+
+.AnnaStrong{
+    float:right;
+    margin-left:50px;
+    margin-right:50px;
+    width:700px;
+  
+}
+
+.CulperRingCode{
+    overflow:hidden;
+    margin-left:50px;
+    margin-right:50px;
+    width:40%;
+}
+
+.HarrietTubman{
+    float:left;
+    margin-right:50px;
+    margin-left:50px;
+    width:70%;
+}
+
+.Harriet{
+    overflow:hidden;
+    margin-left:50px;
+    margin-right:50px;
+    width:30%;  
+
+}
+
+.spy{
+    margin-left:100px;
+    margin-right:100px;
+}
