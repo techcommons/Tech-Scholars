@@ -1,0 +1,154 @@
+/*
+selector {
+  property: value; 
+}
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Abel&family=Bebas+Neue&family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap');
+
+body {
+  background-color: #e9e7da;
+  font-family: "Vollkorn", serif;
+  padding: 40px;
+}
+
+.Navbar, h1{
+    font-family: "Bebas Neue", serif;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #cda34f;
+}
+
+li {
+  float: left;
+}
+
+.Navbar a {
+  display: block;
+  color: #e9e7da;
+  text-align: center;
+  padding: 14px;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+.Navbar a:hover {
+  background-color: #755d2d;
+}
+
+.Navbar li {
+  float: left;
+  border-right:1px solid #bbb;
+}
+
+h1 {
+    color: #373f27;
+    font-family: "Abel", serif;
+    background-color: #c4be99;
+    font-size: 37px;
+}
+
+#Headshot {
+    width: 40%;
+  float: left;
+  margin: 15px 10px 0 0;
+  padding: 10px;
+  text-align: center;
+}
+
+#Headshot img {
+    width: 90%;
+}
+
+#group img, #caption2 {
+    width: 50%;
+  float: right;
+  margin: 0 10px 0 10px;
+  padding: 5px;
+  text-align: center;
+}
+
+h2 {
+    text-align: center;
+    color: #636b46;
+    font-size: 30px;
+}
+
+h3 {
+    color: #3e422c;
+    background-color: #cfc89f;
+    font-size: 25px;
+}
+
+h5 {
+    color: #3a422a;
+    background-color: #d4d1c3;
+}
+
+p {
+    font-size: 19px;
+}
+
+a {
+    color: #4e5437;
+}
+
+#family {
+  display: block;
+  margin: auto;
+  width: 60%;
+  text-align: center;
+}
+
+#husband img{
+  width: 50%;
+}
+
+#husband{
+   text-align:center;
+}
+
+#demonstration img{
+    width: 100%;
+}
+
+#demonstration {
+  display:inline-block;
+  padding-top:40px;
+  text-align: center;
+  width: 32%;
+}
+
+#pilot img{
+    width: 80%;
+}
+
+#pilot {
+  display:inline-block;
+  padding-top:40px;
+  text-align: center;
+  width: 27%;
+}
+
+#sailor img {
+    width: 100%;
+}
+
+#sailor {
+    display:inline-block;
+    padding-top:40px;
+    text-align: center;
+    width: 32%;
+}
+
+#award {
+  display: block;
+  margin: auto;
+  width: 60%;
+  text-align: center;
+}
