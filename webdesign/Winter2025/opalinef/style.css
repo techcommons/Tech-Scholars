@@ -1,0 +1,80 @@
+/*
+selector {
+  property: value; 
+  }
+*/
+
+body{
+    background-color:#b3d5ff;
+}
+
+h1{
+    color:#1c3a7a;
+}
+
+
+h2{
+    width:50%;
+    margin-right:auto;
+    margin-left:auto;
+    font-size:32px;
+}
+
+img{
+    width:500px;
+    display:block;
+    margin-right:auto;
+    margin-left:auto;
+    padding:20px;
+}
+
+.crop img {
+    width: 500px;
+    height: 500px;
+    margin-right:auto;
+    margin-left:auto;
+}
+
+figcaption{
+    width:40%;
+    margin-bottom:25px;
+}
+
+.precursor{
+    border:1px solid black;
+    padding:1px;
+    width:50%;
+    margin-right:auto;
+    margin-left:auto;
+}
+
+p{
+    width:50%;
+    margin-right:auto;
+    margin-left:auto;
+}
+
+hr{
+    width:50%;
+    margin-right:auto;
+    margin-left:auto;
+}
+
+h3{
+    width:50%;
+    margin-right:auto;
+    margin-left:auto;
+    color:#1c3a7a;
+    font-size:25px;
+}
+
+ul{
+    list-style-type:none;
+    margin-right: 3%;
+}
+
+ol{
+    width:50%;
+    margin-right:auto;
+    margin-left:auto;
+}
